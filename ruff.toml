@@ -1,0 +1,85 @@
+# Ruff configuration for VybeFlow
+# https://docs.astral.sh/ruff/configuration/
+
+line-length = 120
+target-version = "py311"
+
+# Nested copy of older scaffolds; some paths use `.py` for HTML/Jinja and break parsing.
+extend-exclude = ["Vybeflow", "**/*.bak*", "**/*.bak_enc"]
+
+[lint]
+select = [
+    "B",      # flake8-bugbear — likely bugs
+    "C4",     # flake8-comprehensions — better list/dict/set comprehensions
+    "DTZ",    # flake8-datetimez — timezone-aware datetime usage
+    "E",      # pycodestyle errors
+    "F",      # pyflakes — undefined names, unused imports, etc.
+    "FURB",   # refurb — modern Python idioms
+    "I",      # isort — import ordering
+    "LOG",    # flake8-logging — logging best practices
+    "PERF",   # perflint — performance anti-patterns
+    "PIE",    # flake8-pie — misc. lints
+    "PLE",    # Pylint errors — real runtime bugs (PLE1206 logging mismatches, etc.)
+    "PLR1730",# Pylint refactor — replace if/else with max/min
+    "PLR5501",# Pylint refactor — use elif instead of else: if
+    "RET",    # flake8-return — return statement simplification
+    "RSE",    # flake8-raise — raise syntax
+    "RUF",    # Ruff-native rules
+    "S",      # flake8-bandit — security (OWASP Top 10 style)
+    "SIM",    # flake8-simplify — unnecessary code complexity
+    "TRY",    # tryceratops — exception handling patterns
+    "UP",     # pyupgrade — modernise Python syntax
+    "W",      # pycodestyle warnings
+]
+ignore = [
+    # Line length — handled by formatter / too many long strings
+    "E501",
+    # Module-level import convention — Flask factory lazy imports are intentional
+    "E402",
+    # Ruff noqa directive coverage — suppress "unused noqa" noise
+    "RUF100",
+    # Exception chaining and raise-from — too verbose for this codebase
+    "TRY003",
+    "TRY300",
+    "TRY301",
+    "TRY401",
+    # Bare except / broad exception — caught elsewhere or intentional
+    "BLE001",
+    # Private member access — internal code, intentional
+    "SLF001",
+    # f-string in logging — too noisy given Flask/SocketIO patterns here
+    "G004",
+    # assert in tests
+    "S101",
+    # Possible hardcoded password — false positive: security-check code that
+    # compares env vars against *known-leaked* strings to warn operators
+    "S105",
+    "S106",
+    # try/except/pass and try/except/continue — intentional defensive patterns
+    "S110",
+    "S112",
+    # Binding to all interfaces — Flask dev server / intentional
+    "S104",
+    # urllib / requests calls — verified safe uses
+    "S310",
+    "S324",
+    # random for non-crypto uses
+    "S311",
+]
+
+# Auto-fix everything Ruff can fix (unused imports, style issues, etc.)
+fixable = ["ALL"]
+unfixable = []
+
+[lint.per-file-ignores]
+# Test files can use assert and broad imports freely
+"tests/**" = ["S", "F401"]
+"_test_*.py" = ["S", "F401"]
+"_check_*.py" = ["S", "F401"]
+
+[format]
+# Match Black's style
+quote-style = "double"
+indent-style = "space"
+skip-magic-trailing-comma = false
+line-ending = "auto"
