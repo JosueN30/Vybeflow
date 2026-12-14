@@ -1,0 +1,656 @@
+WARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.
+ * Running on http://127.0.0.1:5000
+Press CTRL+C to quit
+127.0.0.1 - - [03/Nov/2026 18:49:01] "GET / HTTP/1.1" 302 -
+127.0.0.1 - - [03/Nov/2026 18:49:07] "GET / HTTP/1.1" 302 -
+127.0.0.1 - - [03/Nov/2026 18:49:07] "GET /login HTTP/1.1" 200 -
+127.0.0.1 - - [03/Nov/2026 19:05:05] "GET / HTTP/1.1" 302 -
+127.0.0.1 - - [03/Nov/2026 19:05:05] "GET /login HTTP/1.1" 200 -
+127.0.0.1 - - [03/Nov/2026 19:05:05] "GET /static/css/style.css?v=1793663929 HTTP/1.1" 200 -
+127.0.0.1 - - [03/Nov/2026 19:05:05] "GET /static/css/vf-interactions.css?v=1776786818 HTTP/1.1" 200 -
+127.0.0.1 - - [03/Nov/2026 19:05:05] "GET /static/manifest.json?v=1775758788 HTTP/1.1" 200 -
+127.0.0.1 - - [03/Nov/2026 19:05:05] "GET /static/css/strike-effects.css?v=1791312639 HTTP/1.1" 200 -
+127.0.0.1 - - [03/Nov/2026 19:05:05] "GET /static/js/animated-emojis.js?v=1782949056 HTTP/1.1" 200 -
+127.0.0.1 - - [03/Nov/2026 19:05:05] "GET /static/js/passkey.js?v=1782925464 HTTP/1.1" 200 -
+127.0.0.1 - - [03/Nov/2026 19:05:05] "GET /static/js/vf_theme_enforcer_bot.js?v=1793663959 HTTP/1.1" 200 -
+127.0.0.1 - - [03/Nov/2026 19:05:05] "GET /static/js/strike-system.js?v=1791312663 HTTP/1.1" 200 -
+127.0.0.1 - - [03/Nov/2026 19:05:05] "GET /static/js/vf_logo_login.js?v=1778556766 HTTP/1.1" 200 -
+127.0.0.1 - - [03/Nov/2026 19:05:05] "GET /static/js/auth.js?v=1777391196 HTTP/1.1" 200 -
+127.0.0.1 - - [03/Nov/2026 19:05:05] "GET /static/js/i18n_app.js?v=1773406856 HTTP/1.1" 200 -
+127.0.0.1 - - [03/Nov/2026 19:05:05] "GET /static/js/vf-avatar-dance.js?v=1775855886 HTTP/1.1" 200 -
+127.0.0.1 - - [03/Nov/2026 19:05:05] "GET /static/js/vf-transitions.js?v=1779839600 HTTP/1.1" 200 -
+127.0.0.1 - - [03/Nov/2026 19:05:05] "GET /static/js/vf-device-fingerprint.js?v=1793664973 HTTP/1.1" 200 -
+127.0.0.1 - - [03/Nov/2026 19:05:05] "GET /static/js/themes.js?v=1775592122 HTTP/1.1" 200 -
+127.0.0.1 - - [03/Nov/2026 19:05:05] "GET /static/css/animated-emojis.css?v=1782948786 HTTP/1.1" 200 -
+127.0.0.1 - - [03/Nov/2026 19:05:05] "GET /static/js/theme_prefs.js?v=1776718788 HTTP/1.1" 200 -
+127.0.0.1 - - [03/Nov/2026 19:05:05] "GET /static/js/sentinel.js?v=1776708522 HTTP/1.1" 200 -
+127.0.0.1 - - [03/Nov/2026 19:05:05] "GET /static/js/vf-touch-feedback.js?v=1776094124 HTTP/1.1" 200 -
+127.0.0.1 - - [03/Nov/2026 19:05:06] "GET /static/css/director_state.css?v=1776093704 HTTP/1.1" 200 -
+127.0.0.1 - - [03/Nov/2026 19:05:06] "GET /static/VFlogo_clean.png HTTP/1.1" 304 -
+127.0.0.1 - - [03/Nov/2026 19:05:06] "GET /static/css/midnight_tech.css?v=1775680616 HTTP/1.1" 200 -
+127.0.0.1 - - [03/Nov/2026 19:05:06] "GET /static/css/vibe_themes.css?v=1775505416 HTTP/1.1" 200 -
+127.0.0.1 - - [03/Nov/2026 19:05:06] "GET /static/css/graffiti_fonts.css?v=1775692610 HTTP/1.1" 200 -
+127.0.0.1 - - [03/Nov/2026 19:05:06] "GET /api/auth/token HTTP/1.1" 401 -
+127.0.0.1 - - [03/Nov/2026 19:05:07] "POST /api/device/register HTTP/1.1" 401 -
+127.0.0.1 - - [03/Nov/2026 19:05:07] "GET /favicon.ico HTTP/1.1" 200 -
+127.0.0.1 - - [03/Nov/2026 19:05:08] "POST /api/passkey/auth/begin HTTP/1.1" 200 -
+127.0.0.1 - - [03/Nov/2026 19:05:13] "POST /api/sentinel/log HTTP/1.1" 200 -
+127.0.0.1 - - [03/Nov/2026 19:05:33] "POST /api/sentinel/log HTTP/1.1" 200 -
+127.0.0.1 - - [03/Nov/2026 19:05:48] "POST /api/sentinel/log HTTP/1.1" 200 -
+127.0.0.1 - - [03/Nov/2026 19:06:03] "POST /api/sentinel/log HTTP/1.1" 200 -
+127.0.0.1 - - [03/Nov/2026 19:06:18] "POST /api/sentinel/log HTTP/1.1" 200 -
+127.0.0.1 - - [03/Nov/2026 19:06:33] "POST /api/sentinel/log HTTP/1.1" 200 -
+127.0.0.1 - - [03/Nov/2026 19:06:43] "GET /api/gif/search?q=cat HTTP/1.1" 200 -
+127.0.0.1 - - [03/Nov/2026 19:06:48] "POST /api/sentinel/log HTTP/1.1" 200 -
+127.0.0.1 - - [03/Nov/2026 19:07:03] "POST /api/sentinel/log HTTP/1.1" 200 -
+127.0.0.1 - - [03/Nov/2026 19:07:18] "POST /api/sentinel/log HTTP/1.1" 200 -
+127.0.0.1 - - [03/Nov/2026 19:07:27] "POST /api/sentinel/log HTTP/1.1" 200 -
+127.0.0.1 - - [03/Nov/2026 19:07:49] "POST /api/sentinel/log HTTP/1.1" 200 -
+127.0.0.1 - - [03/Nov/2026 19:08:04] "POST /api/sentinel/log HTTP/1.1" 200 -
+127.0.0.1 - - [03/Nov/2026 19:08:18] "POST /api/sentinel/log HTTP/1.1" 200 -
+127.0.0.1 - - [03/Nov/2026 19:08:33] "POST /api/sentinel/log HTTP/1.1" 200 -
+127.0.0.1 - - [03/Nov/2026 19:08:48] "POST /api/sentinel/log HTTP/1.1" 200 -
+127.0.0.1 - - [03/Nov/2026 19:09:03] "POST /api/sentinel/log HTTP/1.1" 200 -
+127.0.0.1 - - [03/Nov/2026 19:09:18] "POST /api/sentinel/log HTTP/1.1" 200 -
+127.0.0.1 - - [03/Nov/2026 19:09:33] "POST /api/sentinel/log HTTP/1.1" 200 -
+127.0.0.1 - - [03/Nov/2026 19:09:48] "POST /api/sentinel/log HTTP/1.1" 200 -
+127.0.0.1 - - [03/Nov/2026 19:09:56] "GET /login HTTP/1.1" 200 -
+127.0.0.1 - - [03/Nov/2026 19:09:59] "GET /static/css/style.css?v=1793663929 HTTP/1.1" 200 -
+127.0.0.1 - - [03/Nov/2026 19:09:59] "GET /static/css/strike-effects.css?v=1791312639 HTTP/1.1" 200 -
+127.0.0.1 - - [03/Nov/2026 19:09:59] "GET /static/css/vf-interactions.css?v=1776786818 HTTP/1.1" 200 -
+127.0.0.1 - - [03/Nov/2026 19:09:59] "GET /static/js/strike-system.js?v=1791312663 HTTP/1.1" 200 -
+127.0.0.1 - - [03/Nov/2026 19:09:59] "GET /static/manifest.json?v=1775758788 HTTP/1.1" 200 -
+127.0.0.1 - - [03/Nov/2026 19:09:59] "GET /static/js/animated-emojis.js?v=1782949056 HTTP/1.1" 200 -
+127.0.0.1 - - [03/Nov/2026 19:09:59] "GET /static/js/passkey.js?v=1782925464 HTTP/1.1" 200 -
+127.0.0.1 - - [03/Nov/2026 19:10:00] "GET /static/js/auth.js?v=1777391196 HTTP/1.1" 200 -
+127.0.0.1 - - [03/Nov/2026 19:10:00] "GET /static/js/vf_logo_login.js?v=1778556766 HTTP/1.1" 200 -
+127.0.0.1 - - [03/Nov/2026 19:10:00] "GET /static/js/i18n_app.js?v=1773406856 HTTP/1.1" 200 -
+127.0.0.1 - - [03/Nov/2026 19:10:00] "GET /static/js/vf_theme_enforcer_bot.js?v=1793663959 HTTP/1.1" 200 -
+127.0.0.1 - - [03/Nov/2026 19:10:01] "GET /static/js/vf-avatar-dance.js?v=1775855886 HTTP/1.1" 200 -
+127.0.0.1 - - [03/Nov/2026 19:10:01] "GET /static/js/themes.js?v=1775592122 HTTP/1.1" 200 -
+127.0.0.1 - - [03/Nov/2026 19:10:01] "GET /static/js/theme_prefs.js?v=1776718788 HTTP/1.1" 200 -
+127.0.0.1 - - [03/Nov/2026 19:10:01] "GET /static/js/vf-device-fingerprint.js?v=1793664973 HTTP/1.1" 200 -
+127.0.0.1 - - [03/Nov/2026 19:10:01] "GET /static/js/vf-touch-feedback.js?v=1776094124 HTTP/1.1" 200 -
+127.0.0.1 - - [03/Nov/2026 19:10:02] "GET /static/js/vf-transitions.js?v=1779839600 HTTP/1.1" 200 -
+127.0.0.1 - - [03/Nov/2026 19:10:02] "GET /static/css/vibe_themes.css?v=1775505416 HTTP/1.1" 200 -
+127.0.0.1 - - [03/Nov/2026 19:10:02] "GET /static/css/director_state.css?v=1776093704 HTTP/1.1" 200 -
+127.0.0.1 - - [03/Nov/2026 19:10:02] "GET /static/sw.js HTTP/1.1" 200 -
+127.0.0.1 - - [03/Nov/2026 19:10:02] "GET /static/js/sentinel.js?v=1776708522 HTTP/1.1" 200 -
+127.0.0.1 - - [03/Nov/2026 19:10:02] "GET /static/css/animated-emojis.css?v=1782948786 HTTP/1.1" 200 -
+127.0.0.1 - - [03/Nov/2026 19:10:02] "GET /static/css/midnight_tech.css?v=1775680616 HTTP/1.1" 200 -
+127.0.0.1 - - [03/Nov/2026 19:10:02] "GET /static/VFlogo_clean.png HTTP/1.1" 200 -
+127.0.0.1 - - [03/Nov/2026 19:10:02] "GET /static/css/graffiti_fonts.css?v=1775692610 HTTP/1.1" 200 -
+127.0.0.1 - - [03/Nov/2026 19:10:02] "GET / HTTP/1.1" 302 -
+127.0.0.1 - - [03/Nov/2026 19:10:03] code 400, message Bad request version ('::\x13\x01\x13\x02\x13\x03À+À/À,À0Ì©Ì¨À\x13À\x14\x00\x9c\x00\x9d\x00/\x005\x01\x00\x079jj\x00\x00\x00-\x00\x02\x01\x01\x00\x05\x00\x05\x01\x00\x00\x00\x00ÿ\x01\x00\x01\x00\x003\x04ï\x04í')
+127.0.0.1 - - [03/Nov/2026 19:10:03] "\x16\x03\x01\x07¦\x01\x00\x07¢\x03\x03\x0f\x0f\x0fi´ÐÁ£³\x86²Ô\x1d\x16\x0f× ¢'Îrµ²ýHúõÀÐ\x0fæ~ jøãÉ´-½WN\x96I\x1b\x00.±è¸\x85\x14Ú.·4më\x7fÞ£\x07ÿô}\x00 ::\x13\x01\x13\x02\x13\x03À+À/À,À0Ì©Ì¨À\x13À\x14\x00\x9c\x00\x9d\x00/\x005\x01\x00\x079jj\x00\x00\x00-\x00\x02\x01\x01\x00\x05\x00\x05\x01\x00\x00\x00\x00ÿ\x01\x00\x01\x00\x003\x04ï\x04í" 400 -
+127.0.0.1 - - [03/Nov/2026 19:10:03] "GET /api/pulses HTTP/1.1" 200 -
+127.0.0.1 - - [03/Nov/2026 19:10:03] code 400, message Bad request version ('Å\x91\x00')
+127.0.0.1 - - [03/Nov/2026 19:10:03] "\x16\x03\x01\x07¦\x01\x00\x07¢\x03\x03û¯ß\x81×O]Ñã>\x11ú4\x17HKçv\x08'\x8b»MxÿáÔ:\x01ùøÛ 3ø9³4Ð\x9dØ¥mhâë\x7fïê\x89ç¯9a\x80Ý[¤==Û$ Å\x91\x00 " 400 -
+127.0.0.1 - - [03/Nov/2026 19:10:03] "GET /static/css/style.css HTTP/1.1" 200 -
+127.0.0.1 - - [03/Nov/2026 19:10:03] "GET /api/auth/token HTTP/1.1" 200 -
+127.0.0.1 - - [03/Nov/2026 19:10:03] "POST /api/sentinel/log HTTP/1.1" 200 -
+127.0.0.1 - - [03/Nov/2026 19:10:03] "POST /api/device/register HTTP/1.1" 200 -
+DST sequence out of order: incoming=0 last=0 uid=4 — possible MITM token theft (attacker used the token first)
+[DST] INVALID token: error=sequence_out_of_order uid=4 ip=127.0.0.1 path=/api/passkey/auth/begin
+127.0.0.1 - - [03/Nov/2026 19:10:03] "POST /api/passkey/auth/begin HTTP/1.1" 200 -
+127.0.0.1 - - [03/Nov/2026 19:10:06] "GET /api/pulses/vapid-public-key HTTP/1.1" 200 -
+127.0.0.1 - - [03/Nov/2026 19:10:07] "POST /login HTTP/1.1" 302 -
+127.0.0.1 - - [03/Nov/2026 19:10:09] "GET /feed HTTP/1.1" 200 -
+[Sentinel:GLOBAL] error | user=DABOSSBITCH | Uncaught TypeError: Cannot read properties of undefined (reading 'length')
+127.0.0.1 - - [03/Nov/2026 19:10:09] "GET /static/js/vault_crypto.js?v=1775672334 HTTP/1.1" 200 -
+127.0.0.1 - - [03/Nov/2026 19:10:09] "GET /static/js/socket.io.min.js?v=1777391576 HTTP/1.1" 200 -
+127.0.0.1 - - [03/Nov/2026 19:10:10] "GET /static/js/director_state.js?v=1779979462 HTTP/1.1" 200 -
+127.0.0.1 - - [03/Nov/2026 19:10:10] "GET /static/js/variable_reward.js?v=1793663695 HTTP/1.1" 200 -
+127.0.0.1 - - [03/Nov/2026 19:10:10] "GET /static/js/feed-engagement.js?v=1776446986 HTTP/1.1" 200 -
+127.0.0.1 - - [03/Nov/2026 19:10:10] "POST /api/sentinel/log HTTP/1.1" 200 -
+127.0.0.1 - - [03/Nov/2026 19:10:10] "GET /api/friends/list HTTP/1.1" 200 -
+127.0.0.1 - - [03/Nov/2026 19:10:10] "GET /api/user/DABOSSBITCH/safety HTTP/1.1" 200 -
+127.0.0.1 - - [03/Nov/2026 19:10:11] "GET /api/posts/list?offset=0&limit=12 HTTP/1.1" 200 -
+127.0.0.1 - - [03/Nov/2026 19:10:11] "GET /api/vault/salt HTTP/1.1" 200 -
+127.0.0.1 - - [03/Nov/2026 19:10:11] "GET /api/user/state HTTP/1.1" 200 -
+127.0.0.1 - - [03/Nov/2026 19:10:11] "GET /static/VFlogo_clean.png?v=1771157600 HTTP/1.1" 200 -
+127.0.0.1 - - [03/Nov/2026 19:10:11] "GET /api/shield/status HTTP/1.1" 200 -
+127.0.0.1 - - [03/Nov/2026 19:10:11] "GET /static/sw.js HTTP/1.1" 304 -
+127.0.0.1 - - [03/Nov/2026 19:10:18] "POST /api/sentinel/log HTTP/1.1" 200 -
+127.0.0.1 - - [03/Nov/2026 19:10:19] "GET /static/VFlogo_clean.png HTTP/1.1" 304 -
+127.0.0.1 - - [03/Nov/2026 19:10:21] "GET /api/trust/score HTTP/1.1" 200 -
+127.0.0.1 - - [03/Nov/2026 19:10:21] "POST /api/sentinel/log HTTP/1.1" 200 -
+127.0.0.1 - - [03/Nov/2026 19:10:21] "POST /api/device/register HTTP/1.1" 200 -
+127.0.0.1 - - [03/Nov/2026 19:10:30] "GET /static/uploads/avatars/5132e137a1e846d8b09b9f76edf9bd37.jpg HTTP/1.1" 200 -
+127.0.0.1 - - [03/Nov/2026 19:10:34] "POST /api/sentinel/log HTTP/1.1" 200 -
+127.0.0.1 - - [03/Nov/2026 19:10:40] "GET /static/css/style.css HTTP/1.1" 200 -
+127.0.0.1 - - [03/Nov/2026 19:10:40] "POST /api/sentinel/log HTTP/1.1" 200 -
+127.0.0.1 - - [03/Nov/2026 19:10:40] "GET / HTTP/1.1" 302 -
+127.0.0.1 - - [03/Nov/2026 19:10:40] "GET /static/VFlogo_clean.png HTTP/1.1" 304 -
+127.0.0.1 - - [03/Nov/2026 19:10:41] "GET /api/pulses HTTP/1.1" 200 -
+127.0.0.1 - - [03/Nov/2026 19:10:41] code 400, message Bad request version ('R¦K\x10¶\x13S«yí\x08Ye%\x89µh1¡\x82oE%\x19àÆ\x13²P\x04iw`Ý\x9aBoæ^§ÐªAð\x07e\x9b\x04àg¹[µ\x91')
+127.0.0.1 - - [03/Nov/2026 19:10:41] "\x16\x03\x01\x07¦\x01\x00\x07¢\x03\x03*?htR\x088\x07ßî\x8d\\A^ÊÃ\x80n\x9eHS]N±6\x17>"3¸.\x14 \x13tÜìE\x87Qô¸=¶J¼\x03*Ó\x9bö=\x16Q,]Ý7:\x9dC:Zwe\x00 ZZ\x13\x01\x13\x02\x13\x03À+À/À,À0Ì©Ì¨À\x13À\x14\x00\x9c\x00\x9d\x00/\x005\x01\x00\x079\x9a\x9a\x00\x00\x003\x04ï\x04íºº\x00\x01\x00\x11ì\x04Àóá\x97×c¬þ\x90b\x1d\x00\x1a2\x95i\x92g\x0bZz-16f±D½ré+¦EJm\x89.¬â\x19e§z,0?ÌTX\x97GwR\x01\x9aÞö\x0d\x1bvxri\x7f ZÆëSªÀû\x8c=\x95\x997\x0cU\x86Ç\x99Út?îq\x92\x9bæ±NÈ\x0fNÒÂmÙ\x900\x96\x04\x96û\x08ç*.Ë\x83E(Ôbì¦ÇS«<}Y\x86\x1f\x06µâ²À-T³ßð\x92\x9a¡³k\x82j\x94Æ^¸û\x07-i\x08þã\x0f\x90i-ôÀG*`*Qµ\x18ì\x07\x07\x0f\x04X\x10ó¢)jVõg$,<`%[\x01eÛ\x9fàDW÷RYc\x90\x1dR¦K\x10¶\x13S«yí\x08Ye%\x89µh1¡\x82oE%\x19àÆ\x13²P\x04iw`Ý\x9aBoæ^§ÐªAð\x07e\x9b\x04àg¹[µ\x91" 400 -
+127.0.0.1 - - [03/Nov/2026 19:10:41] code 400, message Bad request version ('\x08\x83\x9ad\x8c\x9b-\x01')
+127.0.0.1 - - [03/Nov/2026 19:10:41] "\x16\x03\x01\x07\x86\x01\x00\x07\x82\x03\x03o\x88Y$Vëøö\x9f\x1a\x1aí\x07ÝÚí\x88L\x98<\x80\x94H¤\x9dùoI] Öé (Ë\x80ÉÇìxÀÖ\x87  \x9ctäÊõ\x8f\x9fº!CÓë6.µÛZÊ\x8eÜ\x00 ZZ\x13\x01\x13\x02\x13\x03À+À/À,À0Ì©Ì¨À\x13À\x14\x00\x9c\x00\x9d\x00/\x005\x01\x00\x07\x19\x8a\x8a\x00\x00\x00\x1b\x00\x03\x02\x00\x02ÿ\x01\x00\x01\x00\x00\x05\x00\x05\x01\x00\x00\x00\x00\x00#\x00\x00Ê4\x00º\x00¸\x05\x82ß\x13\x02\x01\x05\x82ß\x13\x02\x06\x05\x82ß\x13\x02\x0d\x05\x82ß\x13\x02\x0e\x05\x82ß\x13\x02\x0f\x05\x82ß\x13\x02\x12\x05\x82ß\x13\x02\x13\x05\x82ß\x13\x02\x14\x08\x83\x9ad\x8c\x9b-\x01\x07\x08\x83\x9ad\x8c\x9b-\x01\x08\x08\x83\x9ad\x8c\x9b-\x01\x09\x08\x83\x9ad\x8c\x9b-\x01" 400 -
+127.0.0.1 - - [03/Nov/2026 19:10:41] "GET /api/pulses/count HTTP/1.1" 200 -
+127.0.0.1 - - [03/Nov/2026 19:10:41] "GET /static/VFlogo_clean.png HTTP/1.1" 304 -
+127.0.0.1 - - [03/Nov/2026 19:10:44] "POST /api/sentinel/log HTTP/1.1" 200 -
+127.0.0.1 - - [03/Nov/2026 19:10:47] "GET /static/uploads/avatars/5132e137a1e846d8b09b9f76edf9bd37.jpg?cb=20261102T235442382155 HTTP/1.1" 200 -
+127.0.0.1 - - [03/Nov/2026 19:10:48] "POST /api/sentinel/log HTTP/1.1" 200 -
+127.0.0.1 - - [03/Nov/2026 19:10:49] "GET /static/uploads/avatars/5132e137a1e846d8b09b9f76edf9bd37.jpg?cb=20261006T233917373716 HTTP/1.1" 200 -
+127.0.0.1 - - [03/Nov/2026 19:10:50] "GET /static/uploads/avatars/5132e137a1e846d8b09b9f76edf9bd37.jpg?cb=20261006T233756721544 HTTP/1.1" 200 -
+127.0.0.1 - - [03/Nov/2026 19:10:57] "POST /api/sentinel/log HTTP/1.1" 200 -
+127.0.0.1 - - [03/Nov/2026 19:10:59] "GET /api/unread-count HTTP/1.1" 200 -
+127.0.0.1 - - [03/Nov/2026 19:11:03] "POST /api/sentinel/log HTTP/1.1" 200 -
+127.0.0.1 - - [03/Nov/2026 19:11:10] "GET /api/pulses/count HTTP/1.1" 200 -
+127.0.0.1 - - [03/Nov/2026 19:11:14] "POST /api/sentinel/log HTTP/1.1" 200 -
+127.0.0.1 - - [03/Nov/2026 19:11:18] "POST /api/sentinel/log HTTP/1.1" 200 -
+127.0.0.1 - - [03/Nov/2026 19:11:28] "POST /api/sentinel/log HTTP/1.1" 200 -
+127.0.0.1 - - [03/Nov/2026 19:11:30] "GET /api/unread-count HTTP/1.1" 200 -
+127.0.0.1 - - [03/Nov/2026 19:11:33] "POST /api/sentinel/log HTTP/1.1" 200 -
+127.0.0.1 - - [03/Nov/2026 19:11:40] "GET /api/pulses/count HTTP/1.1" 200 -
+127.0.0.1 - - [03/Nov/2026 19:11:43] "POST /api/sentinel/log HTTP/1.1" 200 -
+127.0.0.1 - - [03/Nov/2026 19:11:48] "POST /api/sentinel/log HTTP/1.1" 200 -
+127.0.0.1 - - [03/Nov/2026 19:11:58] "POST /api/sentinel/log HTTP/1.1" 200 -
+127.0.0.1 - - [03/Nov/2026 19:12:00] "GET /api/unread-count HTTP/1.1" 200 -
+127.0.0.1 - - [03/Nov/2026 19:12:03] "POST /api/sentinel/log HTTP/1.1" 200 -
+127.0.0.1 - - [03/Nov/2026 19:12:10] "GET /api/pulses/count HTTP/1.1" 200 -
+127.0.0.1 - - [03/Nov/2026 19:12:18] "POST /api/sentinel/log HTTP/1.1" 200 -
+127.0.0.1 - - [03/Nov/2026 19:12:30] "GET /api/unread-count HTTP/1.1" 200 -
+127.0.0.1 - - [03/Nov/2026 19:12:33] "POST /api/sentinel/log HTTP/1.1" 200 -
+127.0.0.1 - - [03/Nov/2026 19:12:40] "GET /api/pulses/count HTTP/1.1" 200 -
+127.0.0.1 - - [03/Nov/2026 19:12:45] "POST /api/sentinel/log HTTP/1.1" 200 -
+127.0.0.1 - - [03/Nov/2026 19:12:45] "GET /static/uploads/avatars/5132e137a1e846d8b09b9f76edf9bd37.jpg?cb=20261006T184536355066 HTTP/1.1" 200 -
+127.0.0.1 - - [03/Nov/2026 19:12:45] "POST /api/sentinel/log HTTP/1.1" 200 -
+127.0.0.1 - - [03/Nov/2026 19:12:48] "POST /api/sentinel/log HTTP/1.1" 200 -
+127.0.0.1 - - [03/Nov/2026 19:12:59] "POST /api/sentinel/log HTTP/1.1" 200 -
+127.0.0.1 - - [03/Nov/2026 19:13:00] "GET /api/unread-count HTTP/1.1" 200 -
+127.0.0.1 - - [03/Nov/2026 19:13:03] "POST /api/sentinel/log HTTP/1.1" 200 -
+127.0.0.1 - - [03/Nov/2026 19:13:10] "GET /api/pulses/count HTTP/1.1" 200 -
+127.0.0.1 - - [03/Nov/2026 19:13:14] "POST /api/sentinel/log HTTP/1.1" 200 -
+127.0.0.1 - - [03/Nov/2026 19:13:18] "POST /api/sentinel/log HTTP/1.1" 200 -
+127.0.0.1 - - [03/Nov/2026 19:13:28] "POST /api/sentinel/log HTTP/1.1" 200 -
+127.0.0.1 - - [03/Nov/2026 19:13:30] "GET /api/unread-count HTTP/1.1" 200 -
+127.0.0.1 - - [03/Nov/2026 19:13:33] "POST /api/sentinel/log HTTP/1.1" 200 -
+127.0.0.1 - - [03/Nov/2026 19:13:40] "GET /api/pulses/count HTTP/1.1" 200 -
+127.0.0.1 - - [03/Nov/2026 19:13:44] "POST /api/sentinel/log HTTP/1.1" 200 -
+127.0.0.1 - - [03/Nov/2026 19:13:48] "POST /api/sentinel/log HTTP/1.1" 200 -
+127.0.0.1 - - [03/Nov/2026 19:14:03] "POST /api/sentinel/log HTTP/1.1" 200 -
+127.0.0.1 - - [03/Nov/2026 19:14:05] "GET /api/unread-count HTTP/1.1" 200 -
+127.0.0.1 - - [03/Nov/2026 19:14:18] "POST /api/sentinel/log HTTP/1.1" 200 -
+127.0.0.1 - - [03/Nov/2026 19:14:33] "POST /api/sentinel/log HTTP/1.1" 200 -
+127.0.0.1 - - [03/Nov/2026 19:14:37] "GET /api/pulses/count HTTP/1.1" 200 -
+127.0.0.1 - - [03/Nov/2026 19:14:37] "POST /api/sentinel/log HTTP/1.1" 200 -
+127.0.0.1 - - [03/Nov/2026 19:14:37] "GET /api/unread-count HTTP/1.1" 200 -
+127.0.0.1 - - [03/Nov/2026 19:14:39] "GET /api/pulses/count HTTP/1.1" 200 -
+127.0.0.1 - - [03/Nov/2026 19:14:45] "POST /api/sentinel/log HTTP/1.1" 200 -
+127.0.0.1 - - [03/Nov/2026 19:14:48] "POST /api/sentinel/log HTTP/1.1" 200 -
+127.0.0.1 - - [03/Nov/2026 19:14:54] "GET /static/uploads/avatars/5132e137a1e846d8b09b9f76edf9bd37.jpg?cb=20261006T184435600121 HTTP/1.1" 200 -
+127.0.0.1 - - [03/Nov/2026 19:14:57] "POST /api/sentinel/log HTTP/1.1" 200 -
+127.0.0.1 - - [03/Nov/2026 19:14:59] "GET /api/unread-count HTTP/1.1" 200 -
+127.0.0.1 - - [03/Nov/2026 19:15:01] "GET /u/DABOSSBITCH HTTP/1.1" 301 -
+127.0.0.1 - - [03/Nov/2026 19:15:02] code 400, message Bad request version ('JJ\x13\x01\x13\x02\x13\x03À+À/À,À0Ì©Ì¨À\x13À\x14\x00\x9c\x00\x9d\x00/\x005\x01\x00\x079')
+127.0.0.1 - - [03/Nov/2026 19:15:02] "\x16\x03\x01\x07¦\x01\x00\x07¢\x03\x03x\x89B\x9c\x9b\x1b2\x9cA)Á´v<Y«VqÃ\x1a¹*. è\x13\x9e Ej§\x9c ^+\x04L\x84÷¼bIÝ\x1e_s\x01´ ¢\x13\x1d\x92\x98\x8bë0Ë¿¦¶\x1eF\x92e\x00 JJ\x13\x01\x13\x02\x13\x03À+À/À,À0Ì©Ì¨À\x13À\x14\x00\x9c\x00\x9d\x00/\x005\x01\x00\x079" 400 -
+127.0.0.1 - - [03/Nov/2026 19:15:02] code 400, message Bad request version ('£ü')
+127.0.0.1 - - [03/Nov/2026 19:15:02] "\x16\x03\x01\x07f\x01\x00\x07b\x03\x03G$\x14rÓ8ú¬¹\x8d5é\x85. #á(o²cqÂ!\x82­\x9avß­\x0bU 8£\x8fÒùû\x04®-ý¯,\x0f3¢nA×\x0flãéÖ7é\x88\x9eû#\x04Äh\x00 úú\x13\x01\x13\x02\x13\x03À+À/À,À0Ì©Ì¨À\x13À\x14\x00\x9c\x00\x9d\x00/\x005\x01\x00\x06ù\x9a\x9a\x00\x00\x00\x05\x00\x05\x01\x00\x00\x00\x00\x00\x12\x00\x00\x00\x17\x00\x00\x00\x1b\x00\x03\x02\x00\x02\x00\x10\x00\x0e\x00\x0c\x02h2\x08http/1.1\x003\x04ï\x04í\x9a\x9a\x00\x01\x00\x11ì\x04À37\x12!µm\x90\x06\x12\x9aé:i"lâè¬\x8cG^É¨\x0e¦ãÁ\x8dF-þæ!\x05\x02>5$ ÿÃ\x0cYD®\x8dÜ\x1dÇêÆ¢é\x80NÀ4\x06\x03\x15KÜv{\x93²Î[\x8e0\x08QÏôWçH$W\x1bYåhuá\x8c\x0bÁ\x83ª\x04Icíz\x95ýñ¢gÖ<G <l\x03¤Ù3µz\x93´°£kSs\x03mY\x16\x07·j¼ÉÍË\x93j´\x88d\x8f¢\x9a&Û¯èáV¯\x89ÄD\x1b\x9cÞ¨vâ¥;\x12ÜHÃ\x16DÜD\x91`\x87Î\x03ÜL\x92LG\x8d· àõn\x05\x98\x0dmª-üüÌ¨ÑaC;\x85_àY[tdmCROÄ4\x02èE\x1aµcªÜ¥ëP_áº\x1970¤wÙ!×¼\x1a,¹\x10HÓ3Ø\x18\x0cSp©\x84£!rè\x07\x8c²Çì<©\x11·\x08<+FÕ\x01\x80~´Á\x0d7bý)\x94Ð\x0c\x0b\x1d\x97\x08\x99+)ã×YÂ@GçÜ\x11Ã\x912,\x16\x8b\x0cË\x9bVÕ\x13\x96ze'å¸\x99DT³\x8a!$0sÄánYT\x0dJ³T\x8a\x15\x9c+ÆY\x91©Á\x1c¥S\x00 /í{ÍJ\x89\x8dý\x97)´¶½\x09\x97\x9a\x80µ\x16Î,³9s:1º+\x127zï\x19Ì\x01´wð·mxd"\x88¹MY«À\x13\x14iUy\x0d@\x94¬@jif\x868¦\x08\x0c8 -ÇØ\x06=ø#\x9eu~¦8\x929\x86b\x98)%\x95ª,\x8aÕD\x96Ôw\x81÷\x9c\x93º(\x1d;*\x93\x085:X¿¼p§\x00×Sü\x86w\x80y¾þ\x88\x9a\x12Ñ\x848"!\x90à^\x7fYNgÚ\x14?2º\x86\x15Äóå\x05±é\x00Ð¦\\"¤\x0b)\x94i\x05u\x85õ\x15>ÚV+³)'f\\\x85í\x82Ë\x97\x03ª¤"~\x19ê.~\x94Ï\x93G\x87-%OÄA¿\x85 \x7f\x15\x85\x83e:·\x8cEÀ°["Ch\x04\x91:3©t`ZÓCF\x15~3ÑqÜ\x16\x0d×àµh¦Í ÓtyÕ\x1a\x8fà\x9e\x18¢Ì\x8a\x88Aëù\x99Cå`Q ^^¡§h\x96;êÜ¼\x16\x00ÏX0zjµÍÉ`\x09ð¡j\x1a\x18ÇÏè\x9d\x8b°)pÐÎ¤%\x06\x0e\x80¡1lÇwü££ÖÅè¡\x9b°t\x86\x95\x95n\x1aIÅ\x07ëf¤¼\x17\x14ÌOûË¨C4*ÎH@\\\x12w\x0b|\x8bS\x8b\x1b\x16\x17\x05Ó#¼(û\x00vf%>\x8b+ä0²\x9dÖ ñ\x9c¾ë#o_K\x87Ýát\x90Ã¾,L}5)\x13\x18¤0\x9bì\x0d\x0eBbÄ1È\x1cgwv\x085\x0eû?\x1eh9\x98jF\x91öHpxJLÑ\x81NqZôV*ÏºË·\x16\x04ÁÅ2|bº\x0fê4úâ\x15\x13{\x7f³b\x80\x95 ÃH§Ëß*¾Y\x9bpÄ3\x14töh­"uæQ\x1b\x9d\x97J³'¼ü¡6³x\x1b\x18q\x17Ò\x93`«\x15\x09\x03u¤\x116\x1b\x82\x91k¦ÚÅ\\k°?7\x08\x00\x18q®\x06¶ Ê[ÄÉ\x8dkK¢²S\x02mk\x8fF\x1a¶õÕ\x0c±²Vè\x9a\x9b\x93\x98Né\x813\x89æ\x805\x19B÷±j\x8fA\x1eû)ÁÿQ¢©ãl\x8f\x84\x14ÿ¬Éâ7\x07P5\x03Â¶¶#µµ\x85\x8b+\x99Dªk÷lâ\x10_\x8eô±\x8d\x96³Â«\x09£ü" 400 -
+127.0.0.1 - - [03/Nov/2026 19:15:02] code 400, message Bad request syntax ('\x16\x03\x01\x07\x86\x01\x00\x07\x82\x03\x03\x834Ó')
+127.0.0.1 - - [03/Nov/2026 19:15:02] "\x16\x03\x01\x07\x86\x01\x00\x07\x82\x03\x03\x834Ó" 400 -
+127.0.0.1 - - [03/Nov/2026 19:15:02] code 400, message Bad request version ('ÊÊ\x13\x01\x13\x02\x13\x03À+À/À,À0Ì©Ì¨À\x13À\x14\x00\x9c\x00\x9d\x00/\x005\x01\x00\x06ùzz\x00\x00\x00-\x00\x02\x01\x01\x00')
+127.0.0.1 - - [03/Nov/2026 19:15:02] "\x16\x03\x01\x07f\x01\x00\x07b\x03\x03:$\x0d%% °¦ü§ \x91nYîi2¸ÞuT÷2ËÔá·\\\x0cµ\x93\x94 o\x7fç\x97\x03\x1d\x7f\x88`\x06\x90s®ú@­¢8\x0cÛD\x14\x80UvÒ(&+\x14U\x8b\x00 ÊÊ\x13\x01\x13\x02\x13\x03À+À/À,À0Ì©Ì¨À\x13À\x14\x00\x9c\x00\x9d\x00/\x005\x01\x00\x06ùzz\x00\x00\x00-\x00\x02\x01\x01\x00" 400 -
+127.0.0.1 - - [03/Nov/2026 19:15:02] "GET /api/pulses/vapid-public-key HTTP/1.1" 200 -
+127.0.0.1 - - [03/Nov/2026 19:15:02] "GET /u/DABOSSBITCH HTTP/1.1" 301 -
+127.0.0.1 - - [03/Nov/2026 19:15:02] code 400, message Bad request version ('Hw\x8eÂü')
+127.0.0.1 - - [03/Nov/2026 19:15:02] "\x16\x03\x01\x07Æ\x01\x00\x07Â\x03\x03Ï:ó\x1e\x81/t5D0\x00b\x8a\x99\x8f5q\x1aÉ_ÔÇÝ(QÎ\x15\x0ci\x93ZÚ Hw\x8eÂü" 400 -
+127.0.0.1 - - [03/Nov/2026 19:15:02] code 400, message Bad request version ('\x08\x83\x9ad\x8c\x9b-\x01')
+127.0.0.1 - - [03/Nov/2026 19:15:02] "\x16\x03\x01\x07f\x01\x00\x07b\x03\x03S²X\x06­\x7fOßJçêRðÒ\x00¯\x82\x16¡ñ{ó\x1câ¦%¾\x83­è\x0b¦ a©\x90·\x87\x87:B>\x11×ñOG\x8fy`t\x8b\x06\x13çõ\x9e4\x19Ä/G¯×½\x00 jj\x13\x01\x13\x02\x13\x03À+À/À,À0Ì©Ì¨À\x13À\x14\x00\x9c\x00\x9d\x00/\x005\x01\x00\x06ùÊÊ\x00\x00\x00#\x00\x00\x00\x0d\x00\x1a\x00\x18zz\x09\x04\x09\x05\x09\x06\x04\x03\x08\x04\x04\x01\x05\x03\x08\x05\x05\x01\x08\x06\x06\x01Ê4\x00º\x00¸\x05\x82ß\x13\x02\x01\x05\x82ß\x13\x02\x06\x05\x82ß\x13\x02\x0d\x05\x82ß\x13\x02\x0e\x05\x82ß\x13\x02\x0f\x05\x82ß\x13\x02\x12\x05\x82ß\x13\x02\x13\x05\x82ß\x13\x02\x14\x08\x83\x9ad\x8c\x9b-\x01\x07\x08\x83\x9ad\x8c\x9b-\x01\x08\x08\x83\x9ad\x8c\x9b-\x01\x09\x08\x83\x9ad\x8c\x9b-\x01" 400 -
+127.0.0.1 - - [03/Nov/2026 19:15:02] "GET /u/DABOSSBITCH HTTP/1.1" 301 -
+127.0.0.1 - - [03/Nov/2026 19:15:03] "POST /api/sentinel/log HTTP/1.1" 200 -
+127.0.0.1 - - [03/Nov/2026 19:15:03] "GET /profile/DABOSSBITCH HTTP/1.1" 200 -
+127.0.0.1 - - [03/Nov/2026 19:15:03] "GET /static/uploads/covers/1f6e3ded837e40e49ce469371b4c5dee.jpg HTTP/1.1" 200 -
+127.0.0.1 - - [03/Nov/2026 19:15:03] "GET /static/VFlogo_clean.png?v=1771157600 HTTP/1.1" 304 -
+127.0.0.1 - - [03/Nov/2026 19:15:03] "GET /static/css/vf-interactions.css?v=1776786818 HTTP/1.1" 304 -
+127.0.0.1 - - [03/Nov/2026 19:15:03] "GET /static/css/style.css?v=1793663929 HTTP/1.1" 304 -
+127.0.0.1 - - [03/Nov/2026 19:15:03] "GET /static/css/strike-effects.css?v=1791312639 HTTP/1.1" 304 -
+127.0.0.1 - - [03/Nov/2026 19:15:03] "GET /static/uploads/avatars/5132e137a1e846d8b09b9f76edf9bd37.jpg HTTP/1.1" 304 -
+127.0.0.1 - - [03/Nov/2026 19:15:03] "GET /static/js/auth.js?v=1777391196 HTTP/1.1" 304 -
+127.0.0.1 - - [03/Nov/2026 19:15:03] "GET /static/js/animated-emojis.js?v=1782949056 HTTP/1.1" 304 -
+127.0.0.1 - - [03/Nov/2026 19:15:03] "GET /static/js/strike-system.js?v=1791312663 HTTP/1.1" 304 -
+127.0.0.1 - - [03/Nov/2026 19:15:03] "GET /static/js/vf_theme_enforcer_bot.js?v=1793663959 HTTP/1.1" 304 -
+127.0.0.1 - - [03/Nov/2026 19:15:03] "GET /static/js/i18n_app.js?v=1773406856 HTTP/1.1" 304 -
+127.0.0.1 - - [03/Nov/2026 19:15:03] "GET /static/js/theme_prefs.js?v=1776718788 HTTP/1.1" 304 -
+127.0.0.1 - - [03/Nov/2026 19:15:03] "GET /static/js/themes.js?v=1775592122 HTTP/1.1" 304 -
+127.0.0.1 - - [03/Nov/2026 19:15:03] "GET /static/js/vf-avatar-dance.js?v=1775855886 HTTP/1.1" 304 -
+127.0.0.1 - - [03/Nov/2026 19:15:03] "GET /static/js/vf-transitions.js?v=1779839600 HTTP/1.1" 304 -
+127.0.0.1 - - [03/Nov/2026 19:15:03] "GET /static/js/vf-device-fingerprint.js?v=1793664973 HTTP/1.1" 304 -
+127.0.0.1 - - [03/Nov/2026 19:15:03] "GET /static/js/vf-touch-feedback.js?v=1776094124 HTTP/1.1" 304 -
+127.0.0.1 - - [03/Nov/2026 19:15:03] "GET /static/js/sentinel.js?v=1776708522 HTTP/1.1" 304 -
+127.0.0.1 - - [03/Nov/2026 19:15:03] "GET /static/css/director_state.css?v=1776093704 HTTP/1.1" 304 -
+127.0.0.1 - - [03/Nov/2026 19:15:03] "GET /static/css/animated-emojis.css?v=1782948786 HTTP/1.1" 304 -
+127.0.0.1 - - [03/Nov/2026 19:15:03] "GET /static/uploads/wallpapers/04c7045652304a9294656a55cdfb5063.jpg HTTP/1.1" 200 -
+127.0.0.1 - - [03/Nov/2026 19:15:03] "GET /static/css/midnight_tech.css?v=1775680616 HTTP/1.1" 304 -
+127.0.0.1 - - [03/Nov/2026 19:15:03] "GET /static/css/vibe_themes.css?v=1775505416 HTTP/1.1" 304 -
+127.0.0.1 - - [03/Nov/2026 19:15:03] "GET /static/css/graffiti_fonts.css?v=1775692610 HTTP/1.1" 304 -
+127.0.0.1 - - [03/Nov/2026 19:15:04] "GET /static/sw.js HTTP/1.1" 304 -
+127.0.0.1 - - [03/Nov/2026 19:15:04] "GET / HTTP/1.1" 302 -
+127.0.0.1 - - [03/Nov/2026 19:15:04] "GET /static/VFlogo_clean.png HTTP/1.1" 304 -
+127.0.0.1 - - [03/Nov/2026 19:15:04] "GET /api/pulses HTTP/1.1" 200 -
+127.0.0.1 - - [03/Nov/2026 19:15:04] "GET /static/css/style.css HTTP/1.1" 304 -
+127.0.0.1 - - [03/Nov/2026 19:15:04] code 400, message Bad HTTP/0.9 request type ('\x16\x03\x01\x07¦\x01\x00\x07¢\x03\x03#ÙA?Î$o\x8a\x17ò1ô¡\x150¾ã@')
+127.0.0.1 - - [03/Nov/2026 19:15:04] "\x16\x03\x01\x07¦\x01\x00\x07¢\x03\x03#ÙA?Î$o\x8a\x17ò1ô¡\x150¾ã@\x1d5C\x19Ó\x9e\x10\x84xUw`j" 400 -
+127.0.0.1 - - [03/Nov/2026 19:15:04] code 400, message Bad request version ('zz\x13\x01\x13\x02\x13\x03À+À/À,À0Ì©Ì¨À\x13À\x14\x00\x9c\x00\x9d\x00/\x005\x01\x00\x07\x19')
+127.0.0.1 - - [03/Nov/2026 19:15:04] "\x16\x03\x01\x07\x86\x01\x00\x07\x82\x03\x03(\\§l­ø,'vÑ\x90±b\x05½ùO0ÄAzï&i\x8c\x83¬¥\x98]\x7fb ñë?pz\x9e\x14\x85\x09áéá·\x86öt¬\x1aïüØÛi\x9b·\x86f8='\x96\x17\x00 zz\x13\x01\x13\x02\x13\x03À+À/À,À0Ì©Ì¨À\x13À\x14\x00\x9c\x00\x9d\x00/\x005\x01\x00\x07\x19" 400 -
+127.0.0.1 - - [03/Nov/2026 19:15:05] "GET /api/music/stream?url=https://cdnt-preview.dzcdn.net/api/1/1/0/3/1/0/031a2d0bc24595df5fa3b5e81645bc9a.mp3?hdnea%3Dexp%3D1779146417~acl%3D/api/1/1/0/3/1/0/031a2d0bc24595df5fa3b5e81645bc9a.mp3*~data%3Duser_id%3D0,application_id%3D42~hmac%3D2bd2743a5ee65ab63a6614286489324e8788b2a77232871b84119e0f53ceaabd HTTP/1.1" 206 -
+127.0.0.1 - - [03/Nov/2026 19:15:05] "GET /static/VFlogo_clean.png HTTP/1.1" 304 -
+127.0.0.1 - - [03/Nov/2026 19:15:09] "POST /api/sentinel/log HTTP/1.1" 200 -
+127.0.0.1 - - [03/Nov/2026 19:15:09] "GET /api/pulses/count HTTP/1.1" 200 -
+127.0.0.1 - - [03/Nov/2026 19:15:17] "POST /api/sentinel/log HTTP/1.1" 200 -
+127.0.0.1 - - [03/Nov/2026 19:15:18] "POST /api/sentinel/log HTTP/1.1" 200 -
+127.0.0.1 - - [03/Nov/2026 19:15:21] "POST /api/sentinel/log HTTP/1.1" 200 -
+127.0.0.1 - - [03/Nov/2026 19:15:33] "POST /api/sentinel/log HTTP/1.1" 200 -
+127.0.0.1 - - [03/Nov/2026 19:15:34] "GET /api/unread-count HTTP/1.1" 200 -
+127.0.0.1 - - [03/Nov/2026 19:15:43] "GET /api/pulses/count HTTP/1.1" 200 -
+127.0.0.1 - - [03/Nov/2026 19:15:45] "GET /static/uploads/92a1600fa6cf4c70a81eba565df79a74.jpg?cb=20261006T184435600121 HTTP/1.1" 200 -
+127.0.0.1 - - [03/Nov/2026 19:15:46] "POST /api/sentinel/log HTTP/1.1" 200 -
+127.0.0.1 - - [03/Nov/2026 19:15:48] "POST /api/sentinel/log HTTP/1.1" 200 -
+127.0.0.1 - - [03/Nov/2026 19:15:55] "POST /api/sentinel/log HTTP/1.1" 200 -
+127.0.0.1 - - [03/Nov/2026 19:16:00] "GET /api/unread-count HTTP/1.1" 200 -
+127.0.0.1 - - [03/Nov/2026 19:16:03] "POST /api/sentinel/log HTTP/1.1" 200 -
+127.0.0.1 - - [03/Nov/2026 19:16:10] "GET /api/pulses/count HTTP/1.1" 200 -
+127.0.0.1 - - [03/Nov/2026 19:16:14] "POST /api/sentinel/log HTTP/1.1" 200 -
+127.0.0.1 - - [03/Nov/2026 19:16:18] "POST /api/sentinel/log HTTP/1.1" 200 -
+127.0.0.1 - - [03/Nov/2026 19:16:28] "POST /api/sentinel/log HTTP/1.1" 200 -
+127.0.0.1 - - [03/Nov/2026 19:16:30] "GET /api/unread-count HTTP/1.1" 200 -
+127.0.0.1 - - [03/Nov/2026 19:16:33] "POST /api/sentinel/log HTTP/1.1" 200 -
+127.0.0.1 - - [03/Nov/2026 19:16:40] "GET /api/pulses/count HTTP/1.1" 200 -
+127.0.0.1 - - [03/Nov/2026 19:16:43] "POST /api/sentinel/log HTTP/1.1" 200 -
+127.0.0.1 - - [03/Nov/2026 19:16:48] "POST /api/sentinel/log HTTP/1.1" 200 -
+127.0.0.1 - - [03/Nov/2026 19:16:58] "POST /api/sentinel/log HTTP/1.1" 200 -
+127.0.0.1 - - [03/Nov/2026 19:17:00] "GET /api/unread-count HTTP/1.1" 200 -
+127.0.0.1 - - [03/Nov/2026 19:17:03] "POST /api/sentinel/log HTTP/1.1" 200 -
+127.0.0.1 - - [03/Nov/2026 19:17:10] "GET /api/pulses/count HTTP/1.1" 200 -
+127.0.0.1 - - [03/Nov/2026 19:17:14] "POST /api/sentinel/log HTTP/1.1" 200 -
+127.0.0.1 - - [03/Nov/2026 19:17:18] "POST /api/sentinel/log HTTP/1.1" 200 -
+127.0.0.1 - - [03/Nov/2026 19:17:31] "POST /api/sentinel/log HTTP/1.1" 200 -
+127.0.0.1 - - [03/Nov/2026 19:17:31] "GET /api/unread-count HTTP/1.1" 200 -
+127.0.0.1 - - [03/Nov/2026 19:17:33] "POST /api/sentinel/log HTTP/1.1" 200 -
+127.0.0.1 - - [03/Nov/2026 19:17:40] "GET /api/pulses/count HTTP/1.1" 200 -
+127.0.0.1 - - [03/Nov/2026 19:17:46] "POST /api/sentinel/log HTTP/1.1" 200 -
+127.0.0.1 - - [03/Nov/2026 19:17:53] "POST /api/sentinel/log HTTP/1.1" 200 -
+127.0.0.1 - - [03/Nov/2026 19:17:58] "POST /api/sentinel/log HTTP/1.1" 200 -
+127.0.0.1 - - [03/Nov/2026 19:18:00] "GET /api/unread-count HTTP/1.1" 200 -
+127.0.0.1 - - [03/Nov/2026 19:18:03] "POST /api/sentinel/log HTTP/1.1" 200 -
+127.0.0.1 - - [03/Nov/2026 19:18:11] "GET /api/pulses/count HTTP/1.1" 200 -
+127.0.0.1 - - [03/Nov/2026 19:18:16] "POST /api/sentinel/log HTTP/1.1" 200 -
+127.0.0.1 - - [03/Nov/2026 19:18:18] "POST /api/sentinel/log HTTP/1.1" 200 -
+127.0.0.1 - - [03/Nov/2026 19:18:33] "POST /api/sentinel/log HTTP/1.1" 200 -
+127.0.0.1 - - [03/Nov/2026 19:18:48] "POST /api/sentinel/log HTTP/1.1" 200 -
+127.0.0.1 - - [03/Nov/2026 19:19:03] "POST /api/sentinel/log HTTP/1.1" 200 -
+127.0.0.1 - - [03/Nov/2026 19:19:05] "GET /api/pulses/count HTTP/1.1" 200 -
+127.0.0.1 - - [03/Nov/2026 19:19:05] "GET /api/unread-count HTTP/1.1" 200 -
+127.0.0.1 - - [03/Nov/2026 19:19:11] "GET /register HTTP/1.1" 200 -
+127.0.0.1 - - [03/Nov/2026 19:19:11] "GET /register HTTP/1.1" 200 -
+127.0.0.1 - - [03/Nov/2026 19:19:12] "GET /api/pulses/count HTTP/1.1" 200 -
+127.0.0.1 - - [03/Nov/2026 19:19:17] "POST /api/sentinel/log HTTP/1.1" 200 -
+127.0.0.1 - - [03/Nov/2026 19:19:18] "POST /api/sentinel/log HTTP/1.1" 200 -
+127.0.0.1 - - [03/Nov/2026 19:19:26] "POST /api/sentinel/log HTTP/1.1" 200 -
+127.0.0.1 - - [03/Nov/2026 19:19:33] "GET /api/unread-count HTTP/1.1" 200 -
+127.0.0.1 - - [03/Nov/2026 19:19:33] "POST /api/sentinel/log HTTP/1.1" 200 -
+127.0.0.1 - - [03/Nov/2026 19:19:42] "GET /api/pulses/count HTTP/1.1" 200 -
+127.0.0.1 - - [03/Nov/2026 19:19:46] "POST /api/sentinel/log HTTP/1.1" 200 -
+127.0.0.1 - - [03/Nov/2026 19:19:48] "POST /api/sentinel/log HTTP/1.1" 200 -
+127.0.0.1 - - [03/Nov/2026 19:19:59] "POST /api/sentinel/log HTTP/1.1" 200 -
+127.0.0.1 - - [03/Nov/2026 19:20:00] "GET /api/unread-count HTTP/1.1" 200 -
+127.0.0.1 - - [03/Nov/2026 19:20:03] "POST /api/sentinel/log HTTP/1.1" 200 -
+127.0.0.1 - - [03/Nov/2026 19:20:10] "GET /api/pulses/count HTTP/1.1" 200 -
+127.0.0.1 - - [03/Nov/2026 19:20:14] "POST /api/sentinel/log HTTP/1.1" 200 -
+127.0.0.1 - - [03/Nov/2026 19:20:18] "POST /api/sentinel/log HTTP/1.1" 200 -
+127.0.0.1 - - [03/Nov/2026 19:20:23] "GET /api/gif/search?q=dance HTTP/1.1" 200 -
+127.0.0.1 - - [03/Nov/2026 19:20:33] "POST /api/sentinel/log HTTP/1.1" 200 -
+127.0.0.1 - - [03/Nov/2026 19:20:43] "POST /api/sentinel/log HTTP/1.1" 200 -
+127.0.0.1 - - [03/Nov/2026 19:20:43] "GET /api/pulses/count HTTP/1.1" 200 -
+127.0.0.1 - - [03/Nov/2026 19:20:43] "GET /api/unread-count HTTP/1.1" 200 -
+127.0.0.1 - - [03/Nov/2026 19:20:48] "POST /api/sentinel/log HTTP/1.1" 200 -
+127.0.0.1 - - [03/Nov/2026 19:20:51] "POST /api/sentinel/log HTTP/1.1" 200 -
+127.0.0.1 - - [03/Nov/2026 19:21:00] "GET /api/unread-count HTTP/1.1" 200 -
+127.0.0.1 - - [03/Nov/2026 19:21:03] "POST /api/sentinel/log HTTP/1.1" 200 -
+127.0.0.1 - - [03/Nov/2026 19:21:10] "GET /api/pulses/count HTTP/1.1" 200 -
+127.0.0.1 - - [03/Nov/2026 19:21:13] "POST /api/sentinel/log HTTP/1.1" 200 -
+127.0.0.1 - - [03/Nov/2026 19:21:17] "POST /api/sentinel/log HTTP/1.1" 200 -
+127.0.0.1 - - [03/Nov/2026 19:21:20] "GET /static/uploads/avatars/5132e137a1e846d8b09b9f76edf9bd37.jpg?cb=20261006T183220825211 HTTP/1.1" 200 -
+127.0.0.1 - - [03/Nov/2026 19:21:28] "POST /api/sentinel/log HTTP/1.1" 200 -
+127.0.0.1 - - [03/Nov/2026 19:21:29] "GET /static/uploads/1ad3d611621b44ab841cd4271af62f88.jpg?cb=20261006T183220825211 HTTP/1.1" 200 -
+127.0.0.1 - - [03/Nov/2026 19:21:29] "GET /api/unread-count HTTP/1.1" 200 -
+127.0.0.1 - - [03/Nov/2026 19:21:34] "POST /api/sentinel/log HTTP/1.1" 200 -
+127.0.0.1 - - [03/Nov/2026 19:21:39] "GET /api/pulses/count HTTP/1.1" 200 -
+127.0.0.1 - - [03/Nov/2026 19:21:43] "POST /api/sentinel/log HTTP/1.1" 200 -
+127.0.0.1 - - [03/Nov/2026 19:21:48] "POST /api/sentinel/log HTTP/1.1" 200 -
+127.0.0.1 - - [03/Nov/2026 19:21:57] "POST /api/sentinel/log HTTP/1.1" 200 -
+127.0.0.1 - - [03/Nov/2026 19:22:00] "GET /api/unread-count HTTP/1.1" 200 -
+127.0.0.1 - - [03/Nov/2026 19:22:03] "POST /api/sentinel/log HTTP/1.1" 200 -
+127.0.0.1 - - [03/Nov/2026 19:22:10] "GET /api/pulses/count HTTP/1.1" 200 -
+127.0.0.1 - - [03/Nov/2026 19:22:14] "POST /api/sentinel/log HTTP/1.1" 200 -
+127.0.0.1 - - [03/Nov/2026 19:22:18] "POST /api/sentinel/log HTTP/1.1" 200 -
+127.0.0.1 - - [03/Nov/2026 19:22:28] "POST /api/sentinel/log HTTP/1.1" 200 -
+127.0.0.1 - - [03/Nov/2026 19:22:30] "GET /api/unread-count HTTP/1.1" 200 -
+127.0.0.1 - - [03/Nov/2026 19:22:34] "POST /api/sentinel/log HTTP/1.1" 200 -
+127.0.0.1 - - [03/Nov/2026 19:22:39] "GET /api/pulses/count HTTP/1.1" 200 -
+127.0.0.1 - - [03/Nov/2026 19:22:42] "POST /api/sentinel/log HTTP/1.1" 200 -
+127.0.0.1 - - [03/Nov/2026 19:22:48] "POST /api/sentinel/log HTTP/1.1" 200 -
+127.0.0.1 - - [03/Nov/2026 19:22:57] "POST /api/sentinel/log HTTP/1.1" 200 -
+127.0.0.1 - - [03/Nov/2026 19:22:59] "GET /api/unread-count HTTP/1.1" 200 -
+127.0.0.1 - - [03/Nov/2026 19:23:03] "POST /api/sentinel/log HTTP/1.1" 200 -
+127.0.0.1 - - [03/Nov/2026 19:23:09] "GET /api/pulses/count HTTP/1.1" 200 -
+127.0.0.1 - - [03/Nov/2026 19:23:12] "POST /api/sentinel/log HTTP/1.1" 200 -
+127.0.0.1 - - [03/Nov/2026 19:23:18] "POST /api/sentinel/log HTTP/1.1" 200 -
+127.0.0.1 - - [03/Nov/2026 19:23:27] "POST /api/sentinel/log HTTP/1.1" 200 -
+127.0.0.1 - - [03/Nov/2026 19:23:29] "GET /api/unread-count HTTP/1.1" 200 -
+127.0.0.1 - - [03/Nov/2026 19:23:33] "POST /api/sentinel/log HTTP/1.1" 200 -
+127.0.0.1 - - [03/Nov/2026 19:23:39] "GET /api/pulses/count HTTP/1.1" 200 -
+127.0.0.1 - - [03/Nov/2026 19:23:42] "POST /api/sentinel/log HTTP/1.1" 200 -
+127.0.0.1 - - [03/Nov/2026 19:23:48] "POST /api/sentinel/log HTTP/1.1" 200 -
+127.0.0.1 - - [03/Nov/2026 19:23:51] "POST /api/sentinel/log HTTP/1.1" 200 -
+127.0.0.1 - - [03/Nov/2026 19:24:00] "GET /api/unread-count HTTP/1.1" 200 -
+127.0.0.1 - - [03/Nov/2026 19:24:03] "POST /api/sentinel/log HTTP/1.1" 200 -
+127.0.0.1 - - [03/Nov/2026 19:24:10] "GET /api/pulses/count HTTP/1.1" 200 -
+127.0.0.1 - - [03/Nov/2026 19:24:15] "POST /api/sentinel/log HTTP/1.1" 200 -
+127.0.0.1 - - [03/Nov/2026 19:24:18] "POST /api/sentinel/log HTTP/1.1" 200 -
+127.0.0.1 - - [03/Nov/2026 19:24:33] "POST /api/sentinel/log HTTP/1.1" 200 -
+127.0.0.1 - - [03/Nov/2026 19:24:48] "POST /api/sentinel/log HTTP/1.1" 200 -
+127.0.0.1 - - [03/Nov/2026 19:25:03] "POST /api/sentinel/log HTTP/1.1" 200 -
+127.0.0.1 - - [03/Nov/2026 19:25:18] "POST /api/sentinel/log HTTP/1.1" 200 -
+127.0.0.1 - - [03/Nov/2026 19:25:33] "POST /api/sentinel/log HTTP/1.1" 200 -
+127.0.0.1 - - [03/Nov/2026 19:25:48] "POST /api/sentinel/log HTTP/1.1" 200 -
+127.0.0.1 - - [03/Nov/2026 19:26:03] "POST /api/sentinel/log HTTP/1.1" 200 -
+127.0.0.1 - - [03/Nov/2026 19:26:18] "POST /api/sentinel/log HTTP/1.1" 200 -
+127.0.0.1 - - [03/Nov/2026 19:26:33] "POST /api/sentinel/log HTTP/1.1" 200 -
+127.0.0.1 - - [03/Nov/2026 19:26:48] "POST /api/sentinel/log HTTP/1.1" 200 -
+127.0.0.1 - - [03/Nov/2026 19:27:03] "POST /api/sentinel/log HTTP/1.1" 200 -
+127.0.0.1 - - [03/Nov/2026 19:27:18] "POST /api/sentinel/log HTTP/1.1" 200 -
+127.0.0.1 - - [03/Nov/2026 19:27:33] "POST /api/sentinel/log HTTP/1.1" 200 -
+127.0.0.1 - - [03/Nov/2026 19:27:48] "POST /api/sentinel/log HTTP/1.1" 200 -
+127.0.0.1 - - [03/Nov/2026 19:28:03] "POST /api/sentinel/log HTTP/1.1" 200 -
+127.0.0.1 - - [03/Nov/2026 19:28:18] "POST /api/sentinel/log HTTP/1.1" 200 -
+127.0.0.1 - - [03/Nov/2026 19:28:33] "POST /api/sentinel/log HTTP/1.1" 200 -
+127.0.0.1 - - [03/Nov/2026 19:28:48] "POST /api/sentinel/log HTTP/1.1" 200 -
+127.0.0.1 - - [03/Nov/2026 19:29:03] "POST /api/sentinel/log HTTP/1.1" 200 -
+127.0.0.1 - - [03/Nov/2026 19:29:18] "POST /api/sentinel/log HTTP/1.1" 200 -
+127.0.0.1 - - [03/Nov/2026 19:29:26] "GET /feed HTTP/1.1" 200 -
+127.0.0.1 - - [03/Nov/2026 19:29:26] "GET /feed HTTP/1.1" 200 -
+127.0.0.1 - - [03/Nov/2026 19:29:33] "POST /api/sentinel/log HTTP/1.1" 200 -
+127.0.0.1 - - [03/Nov/2026 19:29:48] "POST /api/sentinel/log HTTP/1.1" 200 -
+127.0.0.1 - - [03/Nov/2026 19:30:03] "POST /api/sentinel/log HTTP/1.1" 200 -
+127.0.0.1 - - [03/Nov/2026 19:30:18] "POST /api/sentinel/log HTTP/1.1" 200 -
+127.0.0.1 - - [03/Nov/2026 19:30:33] "POST /api/sentinel/log HTTP/1.1" 200 -
+127.0.0.1 - - [03/Nov/2026 19:30:48] "POST /api/sentinel/log HTTP/1.1" 200 -
+127.0.0.1 - - [03/Nov/2026 19:31:03] "POST /api/sentinel/log HTTP/1.1" 200 -
+127.0.0.1 - - [03/Nov/2026 19:31:11] "POST /api/zero-trust/behavioral HTTP/1.1" 200 -
+127.0.0.1 - - [03/Nov/2026 19:31:11] "GET /login HTTP/1.1" 200 -
+127.0.0.1 - - [03/Nov/2026 19:31:12] "GET /static/css/style.css?v=1793663929 HTTP/1.1" 304 -
+127.0.0.1 - - [03/Nov/2026 19:31:12] "GET /static/css/strike-effects.css?v=1791312639 HTTP/1.1" 304 -
+127.0.0.1 - - [03/Nov/2026 19:31:13] "GET /static/js/strike-system.js?v=1791312663 HTTP/1.1" 304 -
+127.0.0.1 - - [03/Nov/2026 19:31:13] "GET /static/css/vf-interactions.css?v=1776786818 HTTP/1.1" 304 -
+127.0.0.1 - - [03/Nov/2026 19:31:13] "GET /static/js/animated-emojis.js?v=1782949056 HTTP/1.1" 304 -
+127.0.0.1 - - [03/Nov/2026 19:31:13] "GET /static/js/passkey.js?v=1782925464 HTTP/1.1" 304 -
+127.0.0.1 - - [03/Nov/2026 19:31:13] "GET /static/js/i18n_app.js?v=1773406856 HTTP/1.1" 304 -
+127.0.0.1 - - [03/Nov/2026 19:31:13] "GET /static/js/auth.js?v=1777391196 HTTP/1.1" 304 -
+127.0.0.1 - - [03/Nov/2026 19:31:13] "GET /static/js/vf_logo_login.js?v=1778556766 HTTP/1.1" 304 -
+127.0.0.1 - - [03/Nov/2026 19:31:13] "GET /static/js/themes.js?v=1775592122 HTTP/1.1" 304 -
+127.0.0.1 - - [03/Nov/2026 19:31:13] "GET /static/js/vf_theme_enforcer_bot.js?v=1793663959 HTTP/1.1" 304 -
+127.0.0.1 - - [03/Nov/2026 19:31:13] "GET /static/js/vf-avatar-dance.js?v=1775855886 HTTP/1.1" 304 -
+127.0.0.1 - - [03/Nov/2026 19:31:14] "GET /static/js/vf-touch-feedback.js?v=1776094124 HTTP/1.1" 304 -
+127.0.0.1 - - [03/Nov/2026 19:31:14] "GET /static/js/sentinel.js?v=1776708522 HTTP/1.1" 304 -
+127.0.0.1 - - [03/Nov/2026 19:31:14] "GET /static/js/theme_prefs.js?v=1776718788 HTTP/1.1" 304 -
+127.0.0.1 - - [03/Nov/2026 19:31:14] "GET /static/js/vf-transitions.js?v=1779839600 HTTP/1.1" 304 -
+127.0.0.1 - - [03/Nov/2026 19:31:14] "GET /static/js/vf-device-fingerprint.js?v=1793664973 HTTP/1.1" 304 -
+127.0.0.1 - - [03/Nov/2026 19:31:14] "GET /static/css/animated-emojis.css?v=1782948786 HTTP/1.1" 304 -
+127.0.0.1 - - [03/Nov/2026 19:31:19] "POST /api/sentinel/log HTTP/1.1" 200 -
+127.0.0.1 - - [03/Nov/2026 19:31:22] "GET /static/css/vibe_themes.css?v=1775505416 HTTP/1.1" 304 -
+127.0.0.1 - - [03/Nov/2026 19:31:22] "GET /static/css/director_state.css?v=1776093704 HTTP/1.1" 304 -
+127.0.0.1 - - [03/Nov/2026 19:31:22] "GET /static/sw.js HTTP/1.1" 304 -
+127.0.0.1 - - [03/Nov/2026 19:31:22] "GET /static/css/midnight_tech.css?v=1775680616 HTTP/1.1" 304 -
+127.0.0.1 - - [03/Nov/2026 19:31:22] "GET /static/css/graffiti_fonts.css?v=1775692610 HTTP/1.1" 304 -
+127.0.0.1 - - [03/Nov/2026 19:31:22] "GET /api/auth/token HTTP/1.1" 200 -
+127.0.0.1 - - [03/Nov/2026 19:31:22] "POST /api/device/register HTTP/1.1" 200 -
+127.0.0.1 - - [03/Nov/2026 19:31:23] "GET /static/css/style.css HTTP/1.1" 304 -
+127.0.0.1 - - [03/Nov/2026 19:31:23] "GET /static/VFlogo_clean.png HTTP/1.1" 304 -
+127.0.0.1 - - [03/Nov/2026 19:31:23] "GET / HTTP/1.1" 302 -
+127.0.0.1 - - [03/Nov/2026 19:31:23] code 400, message Bad request version ('\x08\x83\x9ad\x8c\x9b-\x01')
+127.0.0.1 - - [03/Nov/2026 19:31:23] "\x16\x03\x01\x07Æ\x01\x00\x07Â\x03\x03\x15á¡\x1d\x06\x17\x93ôÝV\x98änúÄyWÊ!\x87A\x96\x81`[ê\x0b\x19D>Gb /\x0b\x10°+jv@\x12®\x8cPÐ\x14J\\\x907ür\x8c¬wî\x8d\x18\x0c?¦h¯Q\x00 \x9a\x9a\x13\x01\x13\x02\x13\x03À+À/À,À0Ì©Ì¨À\x13À\x14\x00\x9c\x00\x9d\x00/\x005\x01\x00\x07YZZ\x00\x00\x00\x17\x00\x00þ\x0d\x01\x1a\x00\x00\x01\x00\x01â\x00 áAWV\x16 )±R1N?E\x8c\x90¿/#\x94Oíì'Jàd\x1d9Gé\x16\x0f\x00ð1\x1c¢è3¸ý\x8a\x12hÎr ÛªK~\x80\x94\x1cY\x91Ä3\x0c\\Ú\x8a¤ê6eX=\x0cG\x14P\x98\x90ÿªÕ\x84×$¼êJû/ª\x1bÄnÐ\x8a'é·!ÒÛÙ¤:HpK\x88¬)ù5ù~O½\x94oèÐ\\éi\x1av.¼ã\x04\x0d·=&ùú\x0cE­Æ«eh?ÛP7%½\x8a­,\x84\x7fWÌÉáÉ¸\x9fPS\x85\x02HÉØ9mòI\x81Hì³Z\x9f\x0d\x0foëKÝ\x020?s\x1a\x96×\x10Û?$dâbÀÅÏ'F\x99<¹·Ã®\x09Ôé8\x06\x96\x8ax´ù'Ã»\x93Ô¥\x98å DYÍ!\x98»/£\x1a!g)ó»ÌI£n~ô;í[âjO\x8bSd{\x8eBG¦\x8eaB\x1a\x96Ëd\\\x8aG`Äba:c{\x00\x0d\x00\x1a\x00\x18ZZ\x09\x04\x09\x05\x09\x06\x04\x03\x08\x04\x04\x01\x05\x03\x08\x05\x05\x01\x08\x06\x06\x01ÿ\x01\x00\x01\x00Ê4\x00º\x00¸\x05\x82ß\x13\x02\x01\x05\x82ß\x13\x02\x06\x05\x82ß\x13\x02\x0d\x05\x82ß\x13\x02\x0e\x05\x82ß\x13\x02\x0f\x05\x82ß\x13\x02\x12\x05\x82ß\x13\x02\x13\x05\x82ß\x13\x02\x14\x08\x83\x9ad\x8c\x9b-\x01\x07\x08\x83\x9ad\x8c\x9b-\x01\x08\x08\x83\x9ad\x8c\x9b-\x01\x09\x08\x83\x9ad\x8c\x9b-\x01" 400 -
+127.0.0.1 - - [03/Nov/2026 19:31:23] code 400, message Bad request version ('\x08\x83\x9ad\x8c\x9b-\x01')
+127.0.0.1 - - [03/Nov/2026 19:31:23] "\x16\x03\x01\x07Æ\x01\x00\x07Â\x03\x03Ç\x08*ÛÄ£û[dÏuð\x94v``Åbã+&gø\x9eµ6R±'G\x03Ó ±Â·.P\x1dÂ\x94\x98\x91\x13ð\x03E¶:K\x97\x89\x1dUT«e«³\x91\x9d_È6¾\x00 ªª\x13\x01\x13\x02\x13\x03À+À/À,À0Ì©Ì¨À\x13À\x14\x00\x9c\x00\x9d\x00/\x005\x01\x00\x07Yªª\x00\x00\x00\x05\x00\x05\x01\x00\x00\x00\x00\x00\x10\x00\x0e\x00\x0c\x02h2\x08http/1.1ÿ\x01\x00\x01\x00\x00\x1b\x00\x03\x02\x00\x02þ\x0d\x01\x1a\x00\x00\x01\x00\x01é\x00 \x92Â¹Þ\x0bs±m\x84\x0b¾ÁDô\x95ZÉ]MTºµ\x82$£\x96æø;\x07¥\x06\x00ð£\x94\x805\x13\x13¸ö¨ð`»R¨&<\x87\x11ÎñÕCö\x07$\x81 \x09\x06þS62¢XiS½\x7f\x99[JÆ¦\x94Ñ§,qÜñ\x9cû)F\x81ËX5\x95{.ùxÕá\x0fÔ$(\x8e\x8c1\x1e$h¿®*m\x03VçØdÔÿ\x06"±r~Êç\x85¿ò\x92c3¨'ÚªNH.¢\x05$\x0fúMÑØé\x0bn÷ïLï³^3¢w|RÐ«Ú8µl×\x96ÚµUN\x96\x03Gáè\x95<\x13Ìßx!\x91Ä}\x9aùø\x8e¼½¾_\x9d$µmøøÕ'¤\x8c\x93\x83W\x9b¿\x0eÄ\x1f~úuR¢MÍ8Åõu\x87ô9ÄN¾\x86\x92\x131[\x1fç\x80¸5å^óì(v\x1a?¢ãã\x1eç[ÙÊ£·mu\x04\x15jdv\x04&\x93\x96\x1f0\x00#\x00\x00\x00-\x00\x02\x01\x01\x00\x0d\x00\x1a\x00\x18\x9a\x9a\x09\x04\x09\x05\x09\x06\x04\x03\x08\x04\x04\x01\x05\x03\x08\x05\x05\x01\x08\x06\x06\x01Ê4\x00º\x00¸\x05\x82ß\x13\x02\x01\x05\x82ß\x13\x02\x06\x05\x82ß\x13\x02\x0d\x05\x82ß\x13\x02\x0e\x05\x82ß\x13\x02\x0f\x05\x82ß\x13\x02\x12\x05\x82ß\x13\x02\x13\x05\x82ß\x13\x02\x14\x08\x83\x9ad\x8c\x9b-\x01\x07\x08\x83\x9ad\x8c\x9b-\x01\x08\x08\x83\x9ad\x8c\x9b-\x01\x09\x08\x83\x9ad\x8c\x9b-\x01" 400 -
+DST sequence out of order: incoming=0 last=0 uid=4 — possible MITM token theft (attacker used the token first)
+127.0.0.1 - - [03/Nov/2026 19:31:24] "GET /api/pulses HTTP/1.1" 200 -
+[DST] INVALID token: error=sequence_out_of_order uid=4 ip=127.0.0.1 path=/api/passkey/auth/begin
+127.0.0.1 - - [03/Nov/2026 19:31:24] "GET /static/VFlogo_clean.png HTTP/1.1" 304 -
+127.0.0.1 - - [03/Nov/2026 19:31:27] "POST /api/passkey/auth/begin HTTP/1.1" 200 -
+127.0.0.1 - - [03/Nov/2026 19:31:30] "GET /favicon.ico HTTP/1.1" 200 -
+127.0.0.1 - - [03/Nov/2026 19:31:31] "GET /static/VFlogo_clean.png HTTP/1.1" 304 -
+127.0.0.1 - - [03/Nov/2026 19:31:33] "POST /api/sentinel/log HTTP/1.1" 200 -
+127.0.0.1 - - [03/Nov/2026 19:31:33] "POST /api/sentinel/log HTTP/1.1" 200 -
+127.0.0.1 - - [03/Nov/2026 19:31:44] "GET /api/pulses/count HTTP/1.1" 200 -
+127.0.0.1 - - [03/Nov/2026 19:31:48] "POST /api/sentinel/log HTTP/1.1" 200 -
+127.0.0.1 - - [03/Nov/2026 19:31:50] "POST /api/sentinel/log HTTP/1.1" 200 -
+127.0.0.1 - - [03/Nov/2026 19:32:03] "POST /api/sentinel/log HTTP/1.1" 200 -
+127.0.0.1 - - [03/Nov/2026 19:32:06] "POST /api/sentinel/log HTTP/1.1" 200 -
+127.0.0.1 - - [03/Nov/2026 19:32:14] "GET /api/pulses/count HTTP/1.1" 200 -
+127.0.0.1 - - [03/Nov/2026 19:32:18] "POST /api/sentinel/log HTTP/1.1" 200 -
+127.0.0.1 - - [03/Nov/2026 19:32:18] "POST /api/zero-trust/behavioral HTTP/1.1" 200 -
+127.0.0.1 - - [03/Nov/2026 19:32:21] "POST /api/sentinel/log HTTP/1.1" 200 -
+127.0.0.1 - - [03/Nov/2026 19:32:23] "POST /api/zero-trust/behavioral HTTP/1.1" 200 -
+[VybeFlow LOGIN] FAILED   username='chatcirclebusiness16@gmail.com' user_found=True hash_fmt=unknown
+127.0.0.1 - - [03/Nov/2026 19:32:29] "POST /api/zero-trust/behavioral HTTP/1.1" 200 -
+[SMS] phone lookup failed: Working outside of application context.
+
+This typically means that you attempted to use functionality that needed
+the current application. To solve this, set up an application context
+with app.app_context(). See the documentation for more information.
+127.0.0.1 - - [03/Nov/2026 19:32:32] "POST /login HTTP/1.1" 200 -
+127.0.0.1 - - [03/Nov/2026 19:32:32] "POST /api/sentinel/log HTTP/1.1" 200 -
+127.0.0.1 - - [03/Nov/2026 19:32:32] "POST /api/zero-trust/behavioral HTTP/1.1" 200 -
+127.0.0.1 - - [03/Nov/2026 19:32:33] "POST /api/device/register HTTP/1.1" 401 -
+127.0.0.1 - - [03/Nov/2026 19:32:33] "GET /api/auth/token HTTP/1.1" 401 -
+127.0.0.1 - - [03/Nov/2026 19:32:33] "POST /api/passkey/auth/begin HTTP/1.1" 200 -
+127.0.0.1 - - [03/Nov/2026 19:32:35] "POST /api/sentinel/log HTTP/1.1" 200 -
+127.0.0.1 - - [03/Nov/2026 19:32:40] "POST /api/sentinel/log HTTP/1.1" 200 -
+127.0.0.1 - - [03/Nov/2026 19:32:44] "GET /api/pulses/count HTTP/1.1" 200 -
+127.0.0.1 - - [03/Nov/2026 19:32:49] "POST /api/sentinel/log HTTP/1.1" 200 -
+127.0.0.1 - - [03/Nov/2026 19:32:51] "GET /api/pulses/vapid-public-key HTTP/1.1" 200 -
+127.0.0.1 - - [03/Nov/2026 19:32:58] "POST /api/sentinel/log HTTP/1.1" 200 -
+[Sentinel:GLOBAL] error | user=DABOSSBITCH | Uncaught TypeError: Cannot read properties of undefined (reading 'length')
+127.0.0.1 - - [03/Nov/2026 19:32:59] "POST /api/sentinel/log HTTP/1.1" 200 -
+127.0.0.1 - - [03/Nov/2026 19:33:05] "POST /login HTTP/1.1" 302 -
+127.0.0.1 - - [03/Nov/2026 19:33:05] "GET /feed HTTP/1.1" 200 -
+127.0.0.1 - - [03/Nov/2026 19:33:05] "GET /static/js/variable_reward.js?v=1793663695 HTTP/1.1" 200 -
+127.0.0.1 - - [03/Nov/2026 19:33:05] "GET /static/js/socket.io.min.js?v=1777391576 HTTP/1.1" 200 -
+127.0.0.1 - - [03/Nov/2026 19:33:05] "GET /static/js/director_state.js?v=1779979462 HTTP/1.1" 200 -
+127.0.0.1 - - [03/Nov/2026 19:33:05] "GET /static/js/vault_crypto.js?v=1775672334 HTTP/1.1" 200 -
+127.0.0.1 - - [03/Nov/2026 19:33:05] "GET /static/VFlogo_clean.png?v=1771157600 HTTP/1.1" 200 -
+127.0.0.1 - - [03/Nov/2026 19:33:05] "GET /static/js/feed-engagement.js?v=1776446986 HTTP/1.1" 200 -
+127.0.0.1 - - [03/Nov/2026 19:33:07] "GET /static/uploads/avatars/5132e137a1e846d8b09b9f76edf9bd37.jpg HTTP/1.1" 200 -
+127.0.0.1 - - [03/Nov/2026 19:33:07] "GET /api/trust/score HTTP/1.1" 200 -
+127.0.0.1 - - [03/Nov/2026 19:33:07] "GET /api/friends/list HTTP/1.1" 200 -
+127.0.0.1 - - [03/Nov/2026 19:33:07] "GET /api/posts/list?offset=0&limit=12 HTTP/1.1" 200 -
+127.0.0.1 - - [03/Nov/2026 19:33:07] "GET /api/shield/status HTTP/1.1" 200 -
+127.0.0.1 - - [03/Nov/2026 19:33:07] "GET /api/user/DABOSSBITCH/safety HTTP/1.1" 200 -
+127.0.0.1 - - [03/Nov/2026 19:33:07] "GET /api/user/state HTTP/1.1" 200 -
+127.0.0.1 - - [03/Nov/2026 19:33:08] "GET /api/vault/salt HTTP/1.1" 200 -
+127.0.0.1 - - [03/Nov/2026 19:33:08] "GET /static/sw.js HTTP/1.1" 200 -
+127.0.0.1 - - [03/Nov/2026 19:33:08] "GET /static/css/style.css HTTP/1.1" 200 -
+127.0.0.1 - - [03/Nov/2026 19:33:08] "GET / HTTP/1.1" 302 -
+127.0.0.1 - - [03/Nov/2026 19:33:08] "GET /static/VFlogo_clean.png HTTP/1.1" 304 -
+127.0.0.1 - - [03/Nov/2026 19:33:08] code 400, message Bad request version ('\x18\x99\x96²\x99')
+127.0.0.1 - - [03/Nov/2026 19:33:08] "\x16\x03\x01\x06Æ\x01\x00\x06Â\x03\x03HD5\x083Ð³w°BLÓfc¿Â¤\x8c\x1fì\x0fzæ\x1e,Rüxÿ\x08\x85è \x96 æ\x12Ë¼â\x89Èÿ÷\x1a¥z\x03¢Ñº\x04ÐÖ3bªºÂ\x8cÇÒ\x91P¾\x00 êê\x13\x01\x13\x02\x13\x03À+À/À,À0Ì©Ì¨À\x13À\x14\x00\x9c\x00\x9d\x00/\x005\x01\x00\x06Yúú\x00\x00\x00\x0b\x00\x02\x01\x00\x003\x04ï\x04íJJ\x00\x01\x00\x11ì\x04À×KlºY\x19\x0d\x18\x99\x96²\x99" 400 -
+127.0.0.1 - - [03/Nov/2026 19:33:08] code 400, message Bad request version ('Ö\x08U\x07p¯ì')
+127.0.0.1 - - [03/Nov/2026 19:33:08] "\x16\x03\x01\x07\x06\x01\x00\x07\x02\x03\x03\x81oIä\x14úéEx~\x8dk\x8d×'l\x0fÚù¦ÆVGÛÐ\x90\x17þ\x899º\x9b }?KÄÌ"\x96¥`Ì»ÀØÁ\x85\x18Ã\x10Ö\x86}©\x06¯Ö\x95ø\x0cÔù'5\x00 zz\x13\x01\x13\x02\x13\x03À+À/À,À0Ì©Ì¨À\x13À\x14\x00\x9c\x00\x9d\x00/\x005\x01\x00\x06\x99ÚÚ\x00\x00\x00+\x00\x07\x06jj\x03\x04\x03\x03\x00\x05\x00\x05\x01\x00\x00\x00\x00\x00\x0b\x00\x02\x01\x00ÿ\x01\x00\x01\x00\x00\x12\x00\x00\x003\x04ï\x04íÊÊ\x00\x01\x00\x11ì\x04À¢QÂDÅN®ø¶ÂØª\x03Ó_¢T *p ,\x07\x9ea¦F*À\x84\x0by0¨i³9F\x99.«µ¾ë\x8fcw2I\x13¸´\x12i\x93\x92s«øe\x1f\x0c\x00K¥~7¤$\x0f¢<\x82fÍóå"A\x89c'\x83\x05Ê×\x02N\x03\x11mA\x7fQø\x14\x84\x96LnX©¾Q3À\x84\x1fMq2\x9b\x10(Ï#*2Z\x87û\\\x8d5°p\x1a»\x81R\x091?x\x04Mø~>ÀBcç,Ú×Z\x93\x16{\x01ç\x15ãã\x8f_\x9c+© 7èÄmªS\x95p©fóª\x0b\x1a\x9a\x1ewD{(RÏ\x8fcªÀlµ¥ª\x89Hä±òº°~g&Í*´øI;'B\x13:E í¡'\x92ô`?\x8a\x96gR^Ú(\x80ðú\x96\x0e\x88\x07IÅ\x13iT\x87ÂHq\x8b[\x0dÐ\x84\x02ÜÆ\x8dfr\x92Y«\x01|\x13\x91¯âµ×¤uM¡\x19lËk,È\x0f\x966\x94ÃÇÉ_SU^\x0cÅÀ\x16;\x0cçÁ\x11\x14[§\x18j\x80ò?Ç´CÉ\x056!èz9\x17²AzÇàZ\x1e\x15\x97/Æ@]Òñ^1ô\x9cÄ\x8a6áK@\x04\x07«\x97\x83\x09Ö\x08U\x07p¯ì" 400 -
+127.0.0.1 - - [03/Nov/2026 19:33:08] "GET /socket.io/?EIO=4&transport=polling&t=Q6Z-LJJ HTTP/1.1" 200 -
+127.0.0.1 - - [03/Nov/2026 19:33:08] "GET /api/pulses HTTP/1.1" 200 -
+127.0.0.1 - - [03/Nov/2026 19:33:08] "POST /socket.io/?EIO=4&transport=polling&t=Q6Z-LL6&sid=Z_lCwWV-nPl0ysqKAAAF HTTP/1.1" 200 -
+127.0.0.1 - - [03/Nov/2026 19:33:08] "GET /socket.io/?EIO=4&transport=polling&t=Q6Z-LL9&sid=Z_lCwWV-nPl0ysqKAAAF HTTP/1.1" 200 -
+127.0.0.1 - - [03/Nov/2026 19:33:09] "GET /socket.io/?EIO=4&transport=polling&t=Q6Z-LOT&sid=Z_lCwWV-nPl0ysqKAAAF HTTP/1.1" 200 -
+127.0.0.1 - - [03/Nov/2026 19:33:10] "POST /api/device/register HTTP/1.1" 200 -
+127.0.0.1 - - [03/Nov/2026 19:33:14] "GET /api/pulses/count HTTP/1.1" 200 -
+127.0.0.1 - - [03/Nov/2026 19:33:16] "POST /api/sentinel/log HTTP/1.1" 200 -
+127.0.0.1 - - [03/Nov/2026 19:33:17] "GET /static/uploads/avatars/5132e137a1e846d8b09b9f76edf9bd37.jpg?cb=20261102T235442382155 HTTP/1.1" 200 -
+127.0.0.1 - - [03/Nov/2026 19:33:21] "POST /api/sentinel/log HTTP/1.1" 200 -
+127.0.0.1 - - [03/Nov/2026 19:33:27] "GET /api/unread-count HTTP/1.1" 200 -
+127.0.0.1 - - [03/Nov/2026 19:33:35] "POST /api/sentinel/log HTTP/1.1" 200 -
+127.0.0.1 - - [03/Nov/2026 19:33:37] "GET /api/pulses/count HTTP/1.1" 200 -
+127.0.0.1 - - [03/Nov/2026 19:33:49] "POST /api/sentinel/log HTTP/1.1" 200 -
+127.0.0.1 - - [03/Nov/2026 19:33:53] "GET /static/uploads/avatars/5132e137a1e846d8b09b9f76edf9bd37.jpg?cb=20261006T233756721544 HTTP/1.1" 200 -
+127.0.0.1 - - [03/Nov/2026 19:33:57] "GET /api/unread-count HTTP/1.1" 200 -
+127.0.0.1 - - [03/Nov/2026 19:34:05] "POST /api/sentinel/log HTTP/1.1" 200 -
+127.0.0.1 - - [03/Nov/2026 19:34:07] "GET /api/pulses/count HTTP/1.1" 200 -
+127.0.0.1 - - [03/Nov/2026 19:34:08] "GET /static/uploads/avatars/5132e137a1e846d8b09b9f76edf9bd37.jpg?cb=20261006T184536355066 HTTP/1.1" 200 -
+127.0.0.1 - - [03/Nov/2026 19:34:10] "GET /u/DABOSSBITCH HTTP/1.1" 301 -
+127.0.0.1 - - [03/Nov/2026 19:34:10] code 400, message Bad request version ('\x92é¥°¶6\x10ô%')
+127.0.0.1 - - [03/Nov/2026 19:34:10] code 400, message Bad request version ('\x83Ü\x17\x01QÉ*DM\x84\x9fúkQ\x00\x90(½\x93¨8\x93\x10R"¤ÅïÉ\x10ÚÀ»¸³Lým!&g~°\x17:o\x02ø½ùO¨»U\x05\x97\x17')
+127.0.0.1 - - [03/Nov/2026 19:34:10] code 400, message Bad request version ('zz\x13\x01\x13\x02\x13\x03À+À/À,À0Ì©Ì¨À\x13À\x14\x00\x9c\x00\x9d\x00/\x005\x01\x00\x06\x99úú\x00\x00\x00')
+127.0.0.1 - - [03/Nov/2026 19:34:10] "\x16\x03\x01\x07\x06\x01\x00\x07\x02\x03\x03b÷\x04\x05½ì²\x1c,èº)>>U\x8bv¿!Ùµ¶³\x87òð hoÉ(< +3rå\x0f®\x81÷×©ú\x83ºÚ\x89Õ¸\x92ªÝ\x87ö¿;\x0c\x05¢ï\x9a\x82eü\x00 zz\x13\x01\x13\x02\x13\x03À+À/À,À0Ì©Ì¨À\x13À\x14\x00\x9c\x00\x9d\x00/\x005\x01\x00\x06\x99úú\x00\x00\x00" 400 -
+127.0.0.1 - - [03/Nov/2026 19:34:10] "\x16\x03\x01\x06¦\x01\x00\x06¢\x03\x03v\x8e¥^$\x7f»rÕ^\x94~eE\\¯me\x0d\x98|ïÔ\x83\x19ä\x12i¬\x99ã´ \x9e\x02Í\x03\x8d<\x00\x85ÑS\x0e)Ù\x17ÙÊ§\x13í^BQìý9\x80³Cà\x88;\x8f\x00 \x1a\x1a\x13\x01\x13\x02\x13\x03À+À/À,À0Ì©Ì¨À\x13À\x14\x00\x9c\x00\x9d\x00/\x005\x01\x00\x069úú\x00\x00\x00\x10\x00\x0e\x00\x0c\x02h2\x08http/1.1\x00\x12\x00\x00þ\x0d\x00º\x00\x00\x01\x00\x01\x07\x00 \x8b \x128¸uNÂ\x00©â\x96§\x12ú¥l\x1d\x83Ü\x17\x01QÉ*DM\x84\x9fúkQ\x00\x90(½\x93¨8\x93\x10R"¤ÅïÉ\x10ÚÀ»¸³Lým!&g~°\x17:o\x02ø½ùO¨»U\x05\x97\x17" 400 -
+127.0.0.1 - - [03/Nov/2026 19:34:10] "\x16\x03\x01\x07\x06\x01\x00\x07\x02\x03\x03Uÿb\x91e6½ésÙ\x17\x91Z\x0c³«QÐ²CA\x11¬HèIU2Æ,LÔ \x95ÉöÉÃ!\x9dÞ2/=;IuMø\x0bVóô\x81|\x8b\x8b©i5\x07Ùäñú\x00 \x8a\x8a\x13\x01\x13\x02\x13\x03À+À/À,À0Ì©Ì¨À\x13À\x14\x00\x9c\x00\x9d\x00/\x005\x01\x00\x06\x99zz\x00\x00\x00\x0b\x00\x02\x01\x00\x00-\x00\x02\x01\x01\x003\x04ï\x04í::\x00\x01\x00\x11ì\x04À\x9a¥_g\x08¸\x11\x01¦µL®_\x0b\x7fleZ\x18Iv3<4\x90$\x96ÄË®Ä29\x7fJ¼ñg\x8e\x09\x1b\x9cÄ 8·;\x12\x17Kj\x9e%t\x87#Qì\x87Ç\x11\x8a£\x9beP\x9dÓ\x9d!Ç\x9f}äJI\x06¹\\ÈVVj6Ü\x06x<UO`Ç\x9cÁr\x12\x8a\x9c|¹äÅ£\x88l»)\x8a3ZÂÁürcàvEÖ¹Ê9b\x0d<LÎL\x95½áO}\x85\x92é¥°¶6\x10ô%" 400 -
+127.0.0.1 - - [03/Nov/2026 19:34:10] code 400, message Bad request version ('©\x1bò\x82¦\x82')
+127.0.0.1 - - [03/Nov/2026 19:34:10] "\x16\x03\x01\x06æ\x01\x00\x06â\x03\x03pf\x1c\x04\x83LÉîë½4wb \x04\x9d´\x88þ?8&#!¶\x8f2ÜÐ\x00ûÜ éòæª_\x97B5\x0d`Ð\x9e1\x1f6\x87.lw\x89\x06\x1d©\x1bò\x82¦\x82" 400 -
+127.0.0.1 - - [03/Nov/2026 19:34:10] code 400, message Bad request version ('|\x83tItáÐ²Æ£\x04Þú£Qì\x06\x04ûS,r¶AÑ\x1a')
+127.0.0.1 - - [03/Nov/2026 19:34:10] code 400, message Bad request version ('ÍtÃF')
+127.0.0.1 - - [03/Nov/2026 19:34:10] "\x16\x03\x01\x07\x06\x01\x00\x07\x02\x03\x03ç\x8f8¶R»¡\x984ÈÃ©ªàEíJ5/\x1cþ\x06Á$w\x9còZ\x16¶ðÃ \x1e +Ym&\x94¨\x9e\x13Þ\\áå`J®\x96\x9cüNÙWG\x0d9ã¥m{mõ\x00 ::\x13\x01\x13\x02\x13\x03À+À/À,À0Ì©Ì¨À\x13À\x14\x00\x9c\x00\x9d\x00/\x005\x01\x00\x06\x99ÚÚ\x00\x00\x003\x04ï\x04í\x9a\x9a\x00\x01\x00\x11ì\x04ÀR÷\x9fÉ\x97\x17M5{æ\x81q\x7fÖ¾O,h\x99i¸\x9f¬«u\x11\x8b¤i  )LÅëx\x90¨"\x0fZ\x9b¿1\x17\x0bKZRóÌ}\x0bÂÊY­É¡tFZ#Ö¸ÁäñP\x82¬#\x8a\x9cA\x9e<´\x1b\x13\x88\x9ag0N`Apö5\x9b ¸\x158\x0b£pÅUÒk |\x83tItáÐ²Æ£\x04Þú£Qì\x06\x04ûS,r¶AÑ\x1a" 400 -
+127.0.0.1 - - [03/Nov/2026 19:34:10] "\x16\x03\x01\x07\x06\x01\x00\x07\x02\x03\x03Yãsâñ\x8e§H|?0 \x8c?t¿@]\x15ù.\x86\x8c/¾\x9b8;¯¸{Â ÍtÃF" 400 -
+127.0.0.1 - - [03/Nov/2026 19:34:20] "POST /api/sentinel/log HTTP/1.1" 200 -
+127.0.0.1 - - [03/Nov/2026 19:34:27] "GET /api/unread-count HTTP/1.1" 200 -
+127.0.0.1 - - [03/Nov/2026 19:34:35] "POST /api/sentinel/log HTTP/1.1" 200 -
+127.0.0.1 - - [03/Nov/2026 19:34:37] "GET /api/pulses/count HTTP/1.1" 200 -
+127.0.0.1 - - [03/Nov/2026 19:34:40] "GET /api/gif/search HTTP/1.1" 200 -
+127.0.0.1 - - [03/Nov/2026 19:34:43] "GET /api/liveness/status HTTP/1.1" 200 -
+127.0.0.1 - - [03/Nov/2026 19:34:43] "GET /api/gif/search HTTP/1.1" 200 -
+127.0.0.1 - - [03/Nov/2026 19:34:49] "POST /api/sentinel/log HTTP/1.1" 200 -
+127.0.0.1 - - [03/Nov/2026 19:34:53] "GET /static/js/face-api.min.js HTTP/1.1" 200 -
+127.0.0.1 - - [03/Nov/2026 19:34:53] "GET /static/face_models/tiny_face_detector_model-weights_manifest.json HTTP/1.1" 404 -
+127.0.0.1 - - [03/Nov/2026 19:34:57] "GET /api/gif/search?q=t HTTP/1.1" 200 -
+127.0.0.1 - - [03/Nov/2026 19:34:57] "GET /api/gif/search?q=tu HTTP/1.1" 200 -
+127.0.0.1 - - [03/Nov/2026 19:34:57] "GET /api/unread-count HTTP/1.1" 200 -
+127.0.0.1 - - [03/Nov/2026 19:34:57] "GET /api/gif/search?q=tup HTTP/1.1" 200 -
+127.0.0.1 - - [03/Nov/2026 19:34:58] "GET /api/gif/search?q=tupa HTTP/1.1" 200 -
+127.0.0.1 - - [03/Nov/2026 19:34:58] "GET /api/gif/search?q=tupac HTTP/1.1" 200 -
+127.0.0.1 - - [03/Nov/2026 19:34:58] "GET /api/gif/search?q=tupac HTTP/1.1" 200 -
+127.0.0.1 - - [03/Nov/2026 19:34:59] "GET /api/gif/search?q=tupac%20wes HTTP/1.1" 200 -
+127.0.0.1 - - [03/Nov/2026 19:35:00] "GET /api/gif/search?q=tupac%20west HTTP/1.1" 200 -
+127.0.0.1 - - [03/Nov/2026 19:35:00] "GET /api/gif/search?q=tupac%20wests HTTP/1.1" 200 -
+127.0.0.1 - - [03/Nov/2026 19:35:00] "GET /api/gif/search?q=tupac%20westsi HTTP/1.1" 200 -
+127.0.0.1 - - [03/Nov/2026 19:35:01] "GET /api/gif/search?q=tupac%20westsid HTTP/1.1" 200 -
+127.0.0.1 - - [03/Nov/2026 19:35:03] "GET /api/gif/search?q=tupac%20westside HTTP/1.1" 200 -
+127.0.0.1 - - [03/Nov/2026 19:35:04] "POST /api/sentinel/log HTTP/1.1" 200 -
+127.0.0.1 - - [03/Nov/2026 19:35:07] "GET /u/DABOSSBITCH HTTP/1.1" 301 -
+127.0.0.1 - - [03/Nov/2026 19:35:07] code 400, message Bad request version ('7ä×vcOn§øïYïÛr+´\x9ckà|PÔ')
+127.0.0.1 - - [03/Nov/2026 19:35:07] code 400, message Bad request version ('å\x80\x072¨\x12\x18»ÂqÂ§ó¹\x04³\x97=\x1aÉ|7<ÆqU[>\x039ÍóÇ\x08åc2\x82\x19\x03H\x910\x11\x02çÐ\x03È\x82É2TEÂCRqS>\x0eeUîÄMXZ')
+127.0.0.1 - - [03/Nov/2026 19:35:07] "\x16\x03\x01\x07\x06\x01\x00\x07\x02\x03\x03ÓìÊ7\x0f\x10zy\x8f&\x92Tð\x94\x02ë_¬k\x05\x93tÞ©\x8e\x1ffÎ\x1e7\x0be c\x81»­NYÑå6Ü\x17Æ:S{l\x9déçs|aÑ\x15\x12\x0dY¹Q:\x12z\x00 ::\x13\x01\x13\x02\x13\x03À+À/À,À0Ì©Ì¨À\x13À\x14\x00\x9c\x00\x9d\x00/\x005\x01\x00\x06\x99::\x00\x00\x00-\x00\x02\x01\x01\x00\x05\x00\x05\x01\x00\x00\x00\x00ÿ\x01\x00\x01\x00\x00+\x00\x07\x06\x8a\x8a\x03\x04\x03\x03\x00\x1b\x00\x03\x02\x00\x02þ\x0d\x01\x1a\x00\x00\x01\x00\x01Ó\x00 \x9eÀ\x1cQ\x13CMdj`Mg\\t®ôë9ÄVi<\x963\x81ATu\x13³\x01{\x00ð\x00P\x99_O\x19Êßõ0¦¸±£û\x07]RL(x¥Ý\x9f×}pó\x1b\x94£HÁåye\x021Fo\x9f\x1c\x9c2L\x9c¡³¢P¬«y2Æ&²\x0bw|Iu\x99 \x1d\x93øßA\x1f(F. ¡¦\x1b\x97üÈuvHKMéÙ,R´ç(¯\x9a´LØyñÃ¤z\x02RX×\x03Ïr!rÄ\x07¨\x81ø\x80\x06¨\x9a¡ÔÄã¨Î\x1f8yÜù\x90çå\x94/´c\x14¿.@\x88QO.a?öÊéçqêrî5Q \x81t\x98ç\x11¡\x09ò\x8d3·\x82ìZ4Ã\x04L®\x1a~°¨¡º±FjÕ\x95\x1d7ä×vcOn§øïYïÛr+´\x9ckà|PÔ" 400 -
+127.0.0.1 - - [03/Nov/2026 19:35:07] "\x16\x03\x01\x07\x06\x01\x00\x07\x02\x03\x03\x7fW\x97t²FFäF\x92¬\x9a£jFÊ\x12áp4¶èMÙ»0Ô¬ê\x00|Ý áp\x8e=3²ë\x0bð\x9be½k\x7f*¦¡ ÛÁÊÖ;\x0d\x19Îï\x88<\x07\x0f\x89\x00 \x8a\x8a\x13\x01\x13\x02\x13\x03À+À/À,À0Ì©Ì¨À\x13À\x14\x00\x9c\x00\x9d\x00/\x005\x01\x00\x06\x99êê\x00\x00\x00#\x00\x00\x00\x12\x00\x00\x003\x04ï\x04íÊÊ\x00\x01\x00\x11ì\x04Àfñ¥Òj\x1e®\x90iÊË¦\x12D\x13çc\x01)¬*\x06¢\x10\x1a0²\x19\x92\x1cÅµ¯\x81\x94>'Ñx\x86$\x95$¥O\x86â\x06O©\x8bÃûDL\x18yH©:;\x03R\x8b\x10r\x09È¦x\x96À\x8f&§\x91Z+\x8a#6\x1cêC$4\x9e;Õ\x7fçàµ4æ\x1aª:P\x9b![\x1fS·@Ô*É\x12\x03\x92ó°3\x16\x09å\x80\x072¨\x12\x18»ÂqÂ§ó¹\x04³\x97=\x1aÉ|7<ÆqU[>\x039ÍóÇ\x08åc2\x82\x19\x03H\x910\x11\x02çÐ\x03È\x82É2TEÂCRqS>\x0eeUîÄMXZ" 400 -
+127.0.0.1 - - [03/Nov/2026 19:35:07] code 400, message Bad request version ('Ôà')
+127.0.0.1 - - [03/Nov/2026 19:35:07] "\x16\x03\x01\x06Æ\x01\x00\x06Â\x03\x03¹¬VÏ¯\x03\x80`\x87ÚlÙ¨YZt_Î]r\x9a\x17\x05NàýST 3'\x88 Ôà" 400 -
+127.0.0.1 - - [03/Nov/2026 19:35:07] "GET /u/DABOSSBITCH HTTP/1.1" 301 -
+127.0.0.1 - - [03/Nov/2026 19:35:07] "GET /api/pulses/count HTTP/1.1" 200 -
+127.0.0.1 - - [03/Nov/2026 19:35:07] code 400, message Bad request version ('VÂj]C5\x0fhq')
+127.0.0.1 - - [03/Nov/2026 19:35:08] code 400, message Bad request version ('ºº\x13\x01\x13\x02\x13\x03À+À/À,À0Ì©Ì¨À\x13À\x14\x00\x9c\x00\x9d\x00/\x005\x01\x00\x06\x99')
+127.0.0.1 - - [03/Nov/2026 19:35:08] "\x16\x03\x01\x07\x06\x01\x00\x07\x02\x03\x03\x97\x1aÖ=\x02:B¾\x86üùÌ\\\x1dä\x87Â®\x9e_YÂà\x85m Ç:2\x81\x99À Ù¥Þ¬=jÆ)®=\x13é²/\x14ï\\0\x9eH\x03×\x1a5=³\x89\x96/Àa\x90\x00 ºº\x13\x01\x13\x02\x13\x03À+À/À,À0Ì©Ì¨À\x13À\x14\x00\x9c\x00\x9d\x00/\x005\x01\x00\x06\x99\x9a\x9a\x00\x00\x003\x04ï\x04íÚÚ\x00\x01\x00\x11ì\x04Àv\x12\x1dà#º¾×oü\x13¯ÌÓ\x1aÖ¹\x050\x97¶ýj\x9f\x86Ð\x7fóÌ\x08w\x819æâÇø\x05\x8a\x19"»\x19*«Äu*H`\x14{\x98lÉÀ¿»\x84$ª\x9c\x18\x0cU\x98ô¥/À;\x1cVÂj]C5\x0fhq" 400 -
+127.0.0.1 - - [03/Nov/2026 19:35:08] "\x16\x03\x01\x07\x06\x01\x00\x07\x02\x03\x03ÍjSÄÞ\x1d\x97êéA±\x01WÌç\x8cÞ#Ä\x04¤¤ùá\x890+°V\x93òØ Öi²´ºe\x08þ\x14k«:ï_«zxæÖì'×4sNò\x12F\x98Ìd~\x00 ºº\x13\x01\x13\x02\x13\x03À+À/À,À0Ì©Ì¨À\x13À\x14\x00\x9c\x00\x9d\x00/\x005\x01\x00\x06\x99" 400 -
+127.0.0.1 - - [03/Nov/2026 19:35:08] code 400, message Bad request version ('\x00\x02\x01\x00\x00-\x00\x02\x01\x01\x00')
+127.0.0.1 - - [03/Nov/2026 19:35:08] "\x16\x03\x01\x06¦\x01\x00\x06¢\x03\x03 Âý4\x93}H¶\x05F\x0dYÌ\x03þ$fò6\x97\x1d\x06\x07rõ¬ô°ÄÖR\x92 ó<\x97Äfæä\x00\x84ÌB®n\x19Déà\x11éþ´w""o~\x0e=>];©\x00 ÚÚ\x13\x01\x13\x02\x13\x03À+À/À,À0Ì©Ì¨À\x13À\x14\x00\x9c\x00\x9d\x00/\x005\x01\x00\x069úú\x00\x00\x00\x05\x00\x05\x01\x00\x00\x00\x00\x00\x0b\x00\x02\x01\x00\x00-\x00\x02\x01\x01\x00" 400 -
+[DST] INVALID token: error=missing_token uid=4 ip=127.0.0.1 path=/api/posts/create
+127.0.0.1 - - [03/Nov/2026 19:35:18] "POST /api/posts/create HTTP/1.1" 201 -
+127.0.0.1 - - [03/Nov/2026 19:35:18] "GET /static/uploads/92a1600fa6cf4c70a81eba565df79a74.jpg?cb=20261006T184435600121 HTTP/1.1" 200 -
+127.0.0.1 - - [03/Nov/2026 19:35:18] "GET /static/uploads/1ad3d611621b44ab841cd4271af62f88.jpg?cb=20261006T183220825211 HTTP/1.1" 200 -
+127.0.0.1 - - [03/Nov/2026 19:35:19] "GET /static/uploads/avatars/5132e137a1e846d8b09b9f76edf9bd37.jpg?cb=20261104T003518426166 HTTP/1.1" 200 -
+127.0.0.1 - - [03/Nov/2026 19:35:19] "GET /static/uploads/avatars/5132e137a1e846d8b09b9f76edf9bd37.jpg?cb=20261006T233917373716 HTTP/1.1" 200 -
+127.0.0.1 - - [03/Nov/2026 19:35:20] "POST /api/sentinel/log HTTP/1.1" 200 -
+127.0.0.1 - - [03/Nov/2026 19:35:27] "GET /api/unread-count HTTP/1.1" 200 -
+127.0.0.1 - - [03/Nov/2026 19:35:34] "POST /api/sentinel/log HTTP/1.1" 200 -
+127.0.0.1 - - [03/Nov/2026 19:35:37] "GET /api/pulses/count HTTP/1.1" 200 -
+127.0.0.1 - - [03/Nov/2026 19:35:47] "GET /static/uploads/avatars/5132e137a1e846d8b09b9f76edf9bd37.jpg?cb=20261006T184435600121 HTTP/1.1" 200 -
+127.0.0.1 - - [03/Nov/2026 19:35:49] "POST /api/sentinel/log HTTP/1.1" 200 -
+127.0.0.1 - - [03/Nov/2026 19:35:57] "GET /api/unread-count HTTP/1.1" 200 -
+127.0.0.1 - - [03/Nov/2026 19:36:04] "POST /api/sentinel/log HTTP/1.1" 200 -
+127.0.0.1 - - [03/Nov/2026 19:36:07] "GET /api/pulses/count HTTP/1.1" 200 -
+127.0.0.1 - - [03/Nov/2026 19:36:19] "POST /api/sentinel/log HTTP/1.1" 200 -
+127.0.0.1 - - [03/Nov/2026 19:36:27] "GET /api/unread-count HTTP/1.1" 200 -
+127.0.0.1 - - [03/Nov/2026 19:36:34] "POST /api/sentinel/log HTTP/1.1" 200 -
+127.0.0.1 - - [03/Nov/2026 19:36:37] "GET /api/pulses/count HTTP/1.1" 200 -
+127.0.0.1 - - [03/Nov/2026 19:36:49] "POST /api/sentinel/log HTTP/1.1" 200 -
+127.0.0.1 - - [03/Nov/2026 19:36:57] "GET /api/unread-count HTTP/1.1" 200 -
+127.0.0.1 - - [03/Nov/2026 19:37:04] "POST /api/sentinel/log HTTP/1.1" 200 -
+127.0.0.1 - - [03/Nov/2026 19:37:07] "GET /api/pulses/count HTTP/1.1" 200 -
+127.0.0.1 - - [03/Nov/2026 19:37:19] "POST /api/sentinel/log HTTP/1.1" 200 -
+127.0.0.1 - - [03/Nov/2026 19:37:27] "GET /api/unread-count HTTP/1.1" 200 -
+127.0.0.1 - - [03/Nov/2026 19:37:34] "POST /api/sentinel/log HTTP/1.1" 200 -
+127.0.0.1 - - [03/Nov/2026 19:37:37] "GET /api/pulses/count HTTP/1.1" 200 -
+127.0.0.1 - - [03/Nov/2026 19:37:49] "POST /api/sentinel/log HTTP/1.1" 200 -
+127.0.0.1 - - [03/Nov/2026 19:37:57] "GET /api/unread-count HTTP/1.1" 200 -
+127.0.0.1 - - [03/Nov/2026 19:38:04] "POST /api/sentinel/log HTTP/1.1" 200 -
+127.0.0.1 - - [03/Nov/2026 19:38:07] "GET /api/pulses/count HTTP/1.1" 200 -
+127.0.0.1 - - [03/Nov/2026 19:38:19] "POST /api/sentinel/log HTTP/1.1" 200 -
+127.0.0.1 - - [03/Nov/2026 19:38:27] "GET /api/unread-count HTTP/1.1" 200 -
+127.0.0.1 - - [03/Nov/2026 19:38:34] "POST /api/sentinel/log HTTP/1.1" 200 -
+127.0.0.1 - - [03/Nov/2026 19:38:37] "GET /api/pulses/count HTTP/1.1" 200 -
+127.0.0.1 - - [03/Nov/2026 19:38:49] "POST /api/sentinel/log HTTP/1.1" 200 -
+127.0.0.1 - - [03/Nov/2026 19:38:57] "GET /api/unread-count HTTP/1.1" 200 -
+127.0.0.1 - - [03/Nov/2026 19:39:04] "POST /api/sentinel/log HTTP/1.1" 200 -
+127.0.0.1 - - [03/Nov/2026 19:39:07] "GET /api/pulses/count HTTP/1.1" 200 -
+127.0.0.1 - - [03/Nov/2026 19:39:19] "POST /api/sentinel/log HTTP/1.1" 200 -
+127.0.0.1 - - [03/Nov/2026 19:39:27] "GET /api/unread-count HTTP/1.1" 200 -
+127.0.0.1 - - [03/Nov/2026 19:39:34] "POST /api/sentinel/log HTTP/1.1" 200 -
+127.0.0.1 - - [03/Nov/2026 19:39:37] "GET /api/pulses/count HTTP/1.1" 200 -
+127.0.0.1 - - [03/Nov/2026 19:39:42] "GET /static/uploads/avatars/5132e137a1e846d8b09b9f76edf9bd37.jpg?cb=20261006T183220825211 HTTP/1.1" 200 -
+127.0.0.1 - - [03/Nov/2026 19:39:49] "POST /api/sentinel/log HTTP/1.1" 200 -
+[DST] INVALID token: error=missing_token uid=4 ip=127.0.0.1 path=/api/posts/140/street
+127.0.0.1 - - [03/Nov/2026 19:39:52] "POST /api/posts/140/street HTTP/1.1" 200 -
+127.0.0.1 - - [03/Nov/2026 19:39:58] "GET /api/unread-count HTTP/1.1" 200 -
+127.0.0.1 - - [03/Nov/2026 19:40:05] "POST /api/sentinel/log HTTP/1.1" 200 -
+127.0.0.1 - - [03/Nov/2026 19:40:08] "GET /api/pulses/count HTTP/1.1" 200 -
+127.0.0.1 - - [03/Nov/2026 19:40:20] "POST /api/sentinel/log HTTP/1.1" 200 -
+127.0.0.1 - - [03/Nov/2026 19:40:28] "GET /api/unread-count HTTP/1.1" 200 -
+127.0.0.1 - - [03/Nov/2026 19:40:35] "POST /api/sentinel/log HTTP/1.1" 200 -
+127.0.0.1 - - [03/Nov/2026 19:40:38] "GET /api/pulses/count HTTP/1.1" 200 -
+127.0.0.1 - - [03/Nov/2026 19:40:50] "POST /api/sentinel/log HTTP/1.1" 200 -
+127.0.0.1 - - [03/Nov/2026 19:40:58] "GET /api/unread-count HTTP/1.1" 200 -
+127.0.0.1 - - [03/Nov/2026 19:41:05] "POST /api/sentinel/log HTTP/1.1" 200 -
+127.0.0.1 - - [03/Nov/2026 19:41:08] "GET /api/pulses/count HTTP/1.1" 200 -
+127.0.0.1 - - [03/Nov/2026 19:41:20] "POST /api/sentinel/log HTTP/1.1" 200 -
+127.0.0.1 - - [03/Nov/2026 19:41:28] "GET /api/unread-count HTTP/1.1" 200 -
+127.0.0.1 - - [03/Nov/2026 19:41:35] "POST /api/sentinel/log HTTP/1.1" 200 -
+127.0.0.1 - - [03/Nov/2026 19:41:38] "GET /api/pulses/count HTTP/1.1" 200 -
+127.0.0.1 - - [03/Nov/2026 19:41:50] "POST /api/sentinel/log HTTP/1.1" 200 -
+127.0.0.1 - - [03/Nov/2026 19:41:58] "GET /api/unread-count HTTP/1.1" 200 -
+127.0.0.1 - - [03/Nov/2026 19:42:06] "POST /api/sentinel/log HTTP/1.1" 200 -
+127.0.0.1 - - [03/Nov/2026 19:42:08] "GET /api/pulses/count HTTP/1.1" 200 -
+127.0.0.1 - - [03/Nov/2026 19:42:20] "POST /api/sentinel/log HTTP/1.1" 200 -
+127.0.0.1 - - [03/Nov/2026 19:42:28] "GET /api/unread-count HTTP/1.1" 200 -
+127.0.0.1 - - [03/Nov/2026 19:42:36] "POST /api/sentinel/log HTTP/1.1" 200 -
+127.0.0.1 - - [03/Nov/2026 19:42:38] "GET /api/pulses/count HTTP/1.1" 200 -
+127.0.0.1 - - [03/Nov/2026 19:42:50] "POST /api/sentinel/log HTTP/1.1" 200 -
+127.0.0.1 - - [03/Nov/2026 19:42:58] "GET /api/unread-count HTTP/1.1" 200 -
+127.0.0.1 - - [03/Nov/2026 19:43:05] "POST /api/sentinel/log HTTP/1.1" 200 -
+127.0.0.1 - - [03/Nov/2026 19:43:08] "GET /api/pulses/count HTTP/1.1" 200 -
+127.0.0.1 - - [03/Nov/2026 19:43:20] "POST /api/sentinel/log HTTP/1.1" 200 -
+127.0.0.1 - - [03/Nov/2026 19:43:27] "GET /api/unread-count HTTP/1.1" 200 -
+127.0.0.1 - - [03/Nov/2026 19:43:34] "POST /api/sentinel/log HTTP/1.1" 200 -
+127.0.0.1 - - [03/Nov/2026 19:43:37] "GET /api/pulses/count HTTP/1.1" 200 -
+127.0.0.1 - - [03/Nov/2026 19:43:43] "POST /api/sentinel/log HTTP/1.1" 200 -
+Exception in thread VybeStoryCleanup:
+Traceback (most recent call last):
+  File "C:\Users\user\AppData\Local\Programs\Python\Python311\Lib\threading.py", line 1045, in _bootstrap_inner
+    self.run()
+  File "C:\Users\user\AppData\Local\Programs\Python\Python311\Lib\threading.py", line 982, in run
+    self._target(*self._args, **self._kwargs)
+  File "F:\Vybeflow-main\app.py", line 1436, in _sc_loop
+    db.session.rollback()
+  File "C:\Users\user\AppData\Local\Temp\vfenv\Lib\site-packages\sqlalchemy\orm\scoping.py", line 1793, in rollback
+    return self._proxied.rollback()
+           ^^^^^^^^^^^^^
+  File "C:\Users\user\AppData\Local\Temp\vfenv\Lib\site-packages\sqlalchemy\orm\scoping.py", line 197, in _proxied
+    return self.registry()
+           ^^^^^^^^^^^^^^^
+  File "C:\Users\user\AppData\Local\Temp\vfenv\Lib\site-packages\sqlalchemy\util\_collections.py", line 634, in __call__
+    key = self.scopefunc()
+          ^^^^^^^^^^^^^^^^
+  File "C:\Users\user\AppData\Local\Temp\vfenv\Lib\site-packages\flask_sqlalchemy\session.py", line 111, in _app_ctx_id
+    return id(app_ctx._get_current_object())  # type: ignore[attr-defined]
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\user\AppData\Local\Temp\vfenv\Lib\site-packages\werkzeug\local.py", line 519, in _get_current_object
+    raise RuntimeError(unbound_message) from None
+RuntimeError: Working outside of application context.
+
+This typically means that you attempted to use functionality that needed
+the current application. To solve this, set up an application context
+with app.app_context(). See the documentation for more information.

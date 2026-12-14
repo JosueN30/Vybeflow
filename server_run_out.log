@@ -1,0 +1,15 @@
+
+============================================================
+VybeFlow Server Starting...
+============================================================
+Server running at: http://127.0.0.1:5000
+Access from browser: http://127.0.0.1:5000
+Press CTRL+C to stop the server
+============================================================
+
+[DEBUG] Feature routes at startup: 19
+  - /api/e2e/groups -> features.get_encrypted_groups
+  - /api/e2e/groups -> features.create_encrypted_group
+  - /api/e2e/groups/<int:group_id>/members -> features.add_group_member
+ * Serving Flask app 'app'
+ * Debug mode: off
